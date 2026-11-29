@@ -1,54 +1,30 @@
 {
-  "generated": "2026-11-28T04:33:08.836Z",
-  "timestamp": "28.11.2026, 05:33:08",
+  "generated": "2026-11-29T04:32:54.254Z",
+  "timestamp": "29.11.2026, 05:32:54",
   "items": [
-    {
-      "platform": "Bluesky",
-      "author": "@adaswelt.bsky.social",
-      "handle": "adaswelt.bsky.social",
-      "text": "Sagt mal, Bundeswehr-Grundausbildung  Habe jetzt 3 Berichte von Stufenkollegen von K1 mitbekommen, die von Traumatisierung und Mobbing berichten. Geht man so mit Freiwilligen um?",
-      "url": "https://bsky.app/profile/adaswelt.bsky.social/post/3n3cfwd6mzc2h",
-      "engagement": 16,
-      "ts": "2026-11-27T14:35:26.336Z",
-      "followers": 2174,
-      "isBot": false,
-      "sentiment": "kritisch"
-    },
-    {
-      "platform": "Bluesky",
-      "author": "@abgeordnetenwatch.de",
-      "handle": "abgeordnetenwatch.de",
-      "text": "Der beschlossene Haushalt: 555,94 Mrd. € Ausgaben, 31,4 Mrd. € mehr als 2026. Davon gehen 61,85 Mrd. € in Investitionen, u.a. in Verkehr, Digitalisierung und Bundeswehr. Finanziert mit 122,97 Mrd. € neuen Schulden + höhere Alkoholsteuer (+20 %)+ Zuckergetränkesteuer ab Jan'.28",
-      "url": "https://bsky.app/profile/abgeordnetenwatch.de/post/3n3cki72w422e",
-      "engagement": 15,
-      "ts": "2026-11-27T15:56:58.716Z",
-      "followers": 33302,
-      "isBot": false,
-      "sentiment": "positiv"
-    },
     {
       "platform": "Bluesky",
       "author": "@ahaachja.bsky.social",
       "handle": "ahaachja.bsky.social",
       "text": "Vom Sondervermögen einen Haufen Schrott gekauft.\nUS- Schrott, der Internet und cloud benötigt, von den USA abgeschaltet werden kann. Schande ob solch Inkompetenz.",
       "url": "https://bsky.app/profile/ahaachja.bsky.social/post/3n3d7d23djc2l",
-      "engagement": 12,
+      "engagement": 18,
       "ts": "2026-11-27T22:09:56.545Z",
-      "followers": 16101,
+      "followers": 16130,
       "isBot": false,
-      "sentiment": "negativ"
+      "sentiment": "neutral"
     },
     {
       "platform": "Bluesky",
-      "author": "@zeit.de",
-      "handle": "zeit.de",
-      "text": "Heico Hübner folgt auf Christian Freuding als Heeresinspekteur der Bundeswehr. Hübner sei ein hervorragender Nachfolger, sagte Verteidigungsminister Boris Pistorius.",
-      "url": "https://bsky.app/profile/zeit.de/post/3n3cjbkvnyn2i",
-      "engagement": 5,
-      "ts": "2026-11-27T15:23:18.000Z",
-      "followers": 53609,
+      "author": "@florianflade.bsky.social",
+      "handle": "florianflade.bsky.social",
+      "text": "„Boris Pistorius sieht die #Bundeswehr personell gut aufgestellt. Doch eine Auswertung der NZZ zeigt: Auf zehn einfache Soldaten kommen in Deutschland mehr als sieben Offiziere“\n\nwww.nzz.ch/deutschland/...",
+      "url": "https://bsky.app/profile/florianflade.bsky.social/post/3n3eed6ur722m",
+      "engagement": 13,
+      "ts": "2026-11-28T09:12:10.017Z",
+      "followers": 7754,
       "isBot": false,
-      "sentiment": "kritisch"
+      "sentiment": "neutral"
     },
     {
       "platform": "Mastodon",
@@ -59,7 +35,7 @@
       "ts": "2026-11-24T13:27:11.000Z",
       "followers": 87600,
       "isBot": false,
-      "sentiment": "positiv"
+      "sentiment": "neutral"
     },
     {
       "platform": "Mastodon",
@@ -70,19 +46,19 @@
       "ts": "2026-11-22T09:52:03.000Z",
       "followers": 95483,
       "isBot": false,
-      "sentiment": "kritisch"
+      "sentiment": "neutral"
     },
     {
       "platform": "Bluesky",
-      "author": "@urheberulf.bsky.social",
-      "handle": "urheberulf.bsky.social",
-      "text": "Ich war zwar selber nie auf so einer Demo. Trotzdem war es mir damals ganz recht, dass die Bundeswehr auf meine Dienste verzichtet hatte. Sympathisch war mir das „Gleichgewicht des Schreckens“ nie. Erst viel später wurde mir klar, dass es funktioniert hatte. Echt Scheiße, dass wir so etwas brauchen.",
-      "url": "https://bsky.app/profile/urheberulf.bsky.social/post/3n3cbzmctm32p",
-      "engagement": 2,
-      "ts": "2026-11-27T13:25:41.608Z",
-      "followers": 3674,
+      "author": "@dirkmassat.bsky.social",
+      "handle": "dirkmassat.bsky.social",
+      "text": "Was da abläuft, ist kein normales Hilfsprogramm mehr. \n\nDeutsche Werke produzieren ukrainische Drohnen, Joint Ventures in Milliardenhöhe laufen und die Bundeswehr übernimmt deren kriegserprobtes System Delta. \n\nParallel fließen weiter dicke Milliarden an Militärhilfe.",
+      "url": "https://bsky.app/profile/dirkmassat.bsky.social/post/3n3ecnpxklk2j",
+      "engagement": 1,
+      "ts": "2026-11-28T08:42:15.998Z",
+      "followers": 10486,
       "isBot": false,
-      "sentiment": "negativ"
+      "sentiment": "neutral"
     },
     {
       "platform": "Mastodon",
@@ -93,7 +69,7 @@
       "ts": "2026-11-26T18:00:03.000Z",
       "followers": 95483,
       "isBot": false,
-      "sentiment": "positiv"
+      "sentiment": "neutral"
     },
     {
       "platform": "Bluesky",
@@ -236,24 +212,14 @@
       "ts": "Fri, 27 Nov 2026 10:05:12 +0000",
       "alwaysKeep": true,
       "sentiment": "neutral"
-    },
-    {
-      "platform": "Spiegel Politik",
-      "author": "Spiegel Politik",
-      "text": "Bundeswehr: Heico Hübner wird neuer Inspekteur des Heeres",
-      "url": "https://www.spiegel.de/politik/bundeswehr-heico-huebner-wird-neuer-inspekteur-des-heeres-a-a16eb3ee-d796-436e-8e69-34a224079c4f#ref=rss",
-      "engagement": 0,
-      "ts": "Fri, 27 Nov 2026 13:57:00 +0100",
-      "alwaysKeep": true,
-      "sentiment": "neutral"
     }
   ],
   "analysis": {
-    "summary": "Heico Hübner wird neuer Heeresinspekteur der Bundeswehr, Bundeswehr plant Museum für ihre Geschichte, KI soll die Gesundheit verbessern",
+    "summary": "Der Diskurs des Tages dominiert durch Kritik an der Bundeswehr-Strategie, Beschaffungsverzögerungen und die Rolle der Bundeswehr in internationalen Konflikten.",
     "themes": [
-      "Heeresinspekteur Hübner",
-      "Bundeswehr-Museum",
-      "KI in der Bundeswehr"
+      "Pistorius' Wehrdienst-Modell",
+      "Beschaffungsverzögerung ukrainischer Drohnen",
+      "Bundeswehr-Rolle im Senegal"
     ]
   }
 }

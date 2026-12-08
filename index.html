@@ -1,401 +1,128 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>🪖 Bundeswehr Social Digest</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background: #000000;
-      color: #333;
-      min-height: 100vh;
-      padding: 20px;
-    }
-    .container { max-width: 900px; margin: 0 auto; background: white; border-radius: 10px; box-shadow: 0 10px 40px rgba(0,0,0,0.2); overflow: hidden; }
-    .header { background: #2a2a2a; color: white; padding: 40px 20px; text-align: center; }
-    .header h1 { font-size: 2.5em; margin-bottom: 10px; }
-    .header p { font-size: 1.1em; opacity: 0.9; }
-    .timestamp { font-size: 0.9em; opacity: 0.8; margin-top: 10px; }
-    .analysis { background: #f8f9fa; padding: 25px 30px; border-bottom: 1px solid #eee; }
-    .analysis h3 { color: #667eea; font-size: 1.3em; margin-bottom: 12px; border-bottom: 2px solid #667eea; padding-bottom: 8px; }
-    .analysis p { line-height: 1.65; color: #555; margin-bottom: 16px; font-size: 0.98em; }
-    .analysis ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
-    .analysis li { background: rgba(102, 126, 234, 0.1); color: #4a5296; padding: 5px 12px; border-radius: 15px; font-size: 0.88em; font-weight: 500; }
-    .sentbar { display: flex; flex-wrap: wrap; gap: 8px; }
-    .sent-pill { color: #fff; padding: 3px 12px; border-radius: 3px; font-size: 0.8em; font-weight: 600; }
-    .content { padding: 30px; }
-    .source-section { margin-bottom: 40px; }
-    .source-title { color: #667eea; font-size: 1.5em; border-bottom: 3px solid #667eea; padding-bottom: 10px; margin-bottom: 20px; }
-    .source-title .count { font-size: 0.65em; color: #999; font-weight: 400; }
-    .post {
-      margin-bottom: 25px;
-      padding: 15px;
-      background: #f8f9fa;
-      border-left: 5px solid #667eea;
-      border-radius: 5px;
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-    .post:hover { transform: translateX(5px); box-shadow: 0 5px 15px rgba(102, 126, 234, 0.2); }
-    .post-head { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 8px; font-size: 0.85em; }
-    .author { font-weight: 700; color: #333; }
-    .sent { font-weight: 600; }
-    .eng { color: #999; }
-    .post-date { color: #999; font-size: 0.9em; }
-    .post-text { color: #666; line-height: 1.6; margin-bottom: 10px; font-size: 0.95em; }
-    .post-link {
-      display: inline-block;
-      color: #667eea;
-      text-decoration: none;
-      font-size: 0.9em;
-      word-break: break-all;
-      max-width: 100%;
-      padding: 5px;
-      background: rgba(102, 126, 234, 0.1);
-      border-radius: 3px;
-    }
-    .post-link:hover { text-decoration: underline; }
-    .footer { background: #f8f9fa; padding: 20px; text-align: center; color: #999; font-size: 0.9em; border-top: 1px solid #eee; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🪖 Bundeswehr Social Digest</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #000; color: #333; min-height: 100vh; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: #fff; border-radius: 10px; box-shadow: 0 10px 40px rgba(0,0,0,.2); overflow: hidden; }
+.header { background: #2a2a2a; color: #fff; padding: 40px 20px; text-align: center; }
+.header h1 { font-size: 2.3em; margin-bottom: 10px; }
+.header p { font-size: 1.05em; opacity: .9; }
+.timestamp { font-size: .9em; opacity: .8; margin-top: 10px; }
+.content { padding: 30px; }
+.source-section { margin-bottom: 40px; }
+.source-title { color: #667eea; font-size: 1.45em; border-bottom: 3px solid #667eea; padding-bottom: 10px; margin-bottom: 20px; }
+.source-title .count { font-size: .65em; color: #999; font-weight: 400; }
+.card { margin-bottom: 22px; padding: 15px; background: #f8f9fa; border-left: 5px solid #667eea; border-radius: 5px; scroll-margin-top: 10px; }
+.card:target { box-shadow: 0 0 0 3px #667eea55; }
+.head { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 8px; font-size: .85em; color: #999; }
+.head .author { font-weight: 700; color: #333; }
+.title { font-weight: 600; font-size: 1.08em; color: #222; margin-bottom: 6px; }
+.summary { color: #444; line-height: 1.6; margin-bottom: 8px; }
+details { margin: 6px 0 8px; font-size: .9em; color: #666; }
+details summary { cursor: pointer; color: #667eea; }
+details .orig { white-space: pre-line; margin-top: 6px; line-height: 1.55; }
+.orig a, .summary a { color: #667eea; word-break: break-all; }
+.link { display: inline-block; color: #667eea; text-decoration: none; font-size: .88em; padding: 4px 6px; background: rgba(102,126,234,.1); border-radius: 3px; }
+.link:hover { text-decoration: underline; }
+.also { font-size: .82em; color: #888; margin-top: 6px; }
+.also a { color: #888; }
+.footer { background: #f8f9fa; padding: 20px; text-align: center; color: #999; font-size: .85em; border-top: 1px solid #eee; }
+
+.analysis { background: #f8f9fa; padding: 25px 30px; border-bottom: 1px solid #eee; }
+.analysis h3 { color: #667eea; font-size: 1.25em; margin-bottom: 12px; border-bottom: 2px solid #667eea; padding-bottom: 8px; }
+.analysis p { line-height: 1.7; color: #444; margin-bottom: 16px; }
+.analysis sup a { color: #667eea; text-decoration: none; font-size: .75em; margin-left: 1px; }
+.themes { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.themes li { background: rgba(102,126,234,.1); color: #4a5296; padding: 5px 12px; border-radius: 15px; font-size: .88em; font-weight: 500; }
+.themes li a { color: inherit; text-decoration: none; }
+.sentbar { display: flex; flex-wrap: wrap; gap: 8px; }
+.pill { color: #fff; padding: 3px 12px; border-radius: 3px; font-size: .8em; font-weight: 600; }
+.sent { font-weight: 600; }
+</style>
 </head>
 <body>
-  <div class="container">
-    <div class="header">
-      <h1>🪖 Bundeswehr Social Digest</h1>
-      <p>Diskurs in sozialen Medien & offiziellen Quellen</p>
-      <p class="timestamp">Letzte Aktualisierung: 8.12.2026, 05:33:45 · 29 Beiträge</p>
-    </div>
-    <div class="analysis">
-      <h3>Tages-Analyse</h3>
-      <p>Die Bundeswehr plant ein Milliarden-Programm für Weltraumwaffen und plant die Rückgabe von 23 Liegenschaften an Kommunen in NRW. Die Heeresflugabwehr ist wieder aktiv, und es gibt Diskussionen über den Wehrdienst und die Fragebögen.</p>
-      <h3>Diskurs-Schwerpunkte</h3><ul><li>Pistorius' Wehrdienst-Modell</li><li>Beschaffungs-Verzögerung für Rüstungsgüter</li><li>Rückgabe von Liegenschaften an Kommunen in NRW</li></ul>
-      <div class="sentbar"><span class="sent-pill" style="background:#3a7d44">Positiv: 6</span> <span class="sent-pill" style="background:#7a7a7a">Neutral: 5</span> <span class="sent-pill" style="background:#c77d2e">Kritisch: 15</span> <span class="sent-pill" style="background:#b23a3a">Negativ: 3</span></div>
-    </div>
-    <div class="content">
-    <div class="source-section">
-      <h2 class="source-title">Bluesky <span class="count">(5)</span></h2>
-      
-        <div class="post" style="border-left-color:#3a7d44">
-          <div class="post-head">
-            <span class="author">@wiegold.de</span>
-            <span class="sent" style="color:#3a7d44">Positiv</span>
-            <span class="post-date">07.12.2026, 19:23</span>
-            <span class="eng">113 Reaktionen</span>
-          </div>
-          <div class="post-text">Einst löste die Bundeswehr ihre Heeresflugabwehr auf, sie schien nicht mehr nötig. Davon profitierte die Ukraine, die die ausrangierten Gepard-Flugabwehrkanonenpanzer bekam... Jetzt wird die Truppengattung wieder neu aufgebaut.</div>
-          <a href="https://bsky.app/profile/wiegold.de/post/3n43xcrz2bk2k" target="_blank" class="post-link">https://bsky.app/profile/wiegold.de/post/3n43xcrz2bk2k</a>
-        </div>
-        <div class="post" style="border-left-color:#c77d2e">
-          <div class="post-head">
-            <span class="author">@florianflade.bsky.social</span>
-            <span class="sent" style="color:#c77d2e">Kritisch</span>
-            <span class="post-date">07.12.2026, 20:17</span>
-            <span class="eng">16 Reaktionen</span>
-          </div>
-          <div class="post-text">Wen die Tatsache, dass Bundeswehr-Angehörige im #BND dienen - und dann auch in Auslandsoperationen, sogar in Konfliktregionen geschickt werden – überrascht, dem sei ein Blick in die Geschichtsbücher empfohlen, z.B.: Operation &quot;Sommerregen&quot; ojihad.wordpress.com/2021/09/06/s... #Bundeswehr</div>
-          <a href="https://bsky.app/profile/florianflade.bsky.social/post/3n442dl5qs22p" target="_blank" class="post-link">https://bsky.app/profile/florianflade.bsky.social/post/3n442dl5qs22p</a>
-        </div>
-        <div class="post" style="border-left-color:#3a7d44">
-          <div class="post-head">
-            <span class="author">@isolderuhdorfer.bsky.social</span>
-            <span class="sent" style="color:#3a7d44">Positiv</span>
-            <span class="post-date">01.12.2026, 10:35</span>
-            <span class="eng">15 Reaktionen</span>
-          </div>
-          <div class="post-text">Interessant: Die Bundeswehr wächst stark – und das noch bevor die 18-Jährigen mit den Fragebögen eingeplant wurden.
+<div class="container">
+<div class="header">
+  <h1>🪖 Bundeswehr Social Digest</h1>
+  <p>Diskurs in sozialen Medien &amp; Fachpresse</p>
+  <p class="timestamp">Letzte Aktualisierung: 08.12.2026, 21:10 · 31 Beiträge</p>
+</div>
+<div class="analysis"><h3>Tages-Analyse</h3><p>Keine belegbare Analyse verfügbar.</p><div class="sentbar"><span class="pill" style="background:#3a7d44">Positiv: 0</span> <span class="pill" style="background:#7a7a7a">Neutral: 31</span> <span class="pill" style="background:#c77d2e">Kritisch: 0</span> <span class="pill" style="background:#b23a3a">Negativ: 0</span></div></div><div class="content"><div class="source-section"><h2 class="source-title">Bluesky <span class="count">(9)</span></h2><div class="card" id="b1" style="border-left-color:#9e9e9e"><div class="head"><span class="author">@hartpunkt.bsky.social</span><span>08.12.2026 11:11</span><span>18 Reaktionen</span><span>[1]</span></div><div class="summary">Im Rahmen der Neuaufstellung der Heeresflugabwehr wurde gestern erstmals ein Modell des zukünftigen FlaRakPanzers IRIS-T SLS der Bundeswehr gezeigt. Der Beitrag gibt Details zu Lieferzeit, Zweibewaffnung und …</div><details><summary>Originaltext</summary><div class="orig">Im Rahmen der Neuaufstellung der Heeresflugabwehr wurde gestern erstmals ein Modell des zukünftigen FlaRakPanzers IRIS-T SLS der Bundeswehr gezeigt. Der Beitrag gibt Details zu Lieferzeit, Zweibewaffnung und Nachladekonzept.
 
-Grund, laut Reservistenverband: &quot;die durchwachsene Wirtschaftslage (...) und die vergleichsweise guten Einstiegsgehälter bei der Truppe.&quot;
-www.reservistenverband.de/magazin-loya...</div>
-          <a href="https://bsky.app/profile/isolderuhdorfer.bsky.social/post/3n3lwzlnwzs2w" target="_blank" class="post-link">https://bsky.app/profile/isolderuhdorfer.bsky.social/post/3n3lwzlnwzs2w</a>
-        </div>
-        <div class="post" style="border-left-color:#b23a3a">
-          <div class="post-head">
-            <span class="author">@isolderuhdorfer.bsky.social</span>
-            <span class="sent" style="color:#b23a3a">Negativ</span>
-            <span class="post-date">01.12.2026, 10:38</span>
-            <span class="eng">7 Reaktionen</span>
-          </div>
-          <div class="post-text">Ich finde das interessant, weil es so viele Debatten um den Wehrdienst und die Fragebögen gibt. Und bei der Bundeswehr verdient man schon länger recht gut.
+<a href="https://www.hartpunkt.de/flarakpanzer-iris-t-sls-details-zur-zweitbewaffnung-und-zum-nachladekonzept/" target="_blank" rel="noopener">hartpunkt.de/flarakpanzer-iris-t-sls-details-zu…</a>
 
-Und dann kommt die Realität, mit steigenden Preisen und einem schwierigen Jobmarkt. Und dann entscheidet am Ende doch das Gehalt.</div>
-          <a href="https://bsky.app/profile/isolderuhdorfer.bsky.social/post/3n3lx6xajbk2w" target="_blank" class="post-link">https://bsky.app/profile/isolderuhdorfer.bsky.social/post/3n3lx6xajbk2w</a>
-        </div>
-        <div class="post" style="border-left-color:#3a7d44">
-          <div class="post-head">
-            <span class="author">@ahaachja.bsky.social</span>
-            <span class="sent" style="color:#3a7d44">Positiv</span>
-            <span class="post-date">07.12.2026, 20:28</span>
-            <span class="eng">1 Reaktionen</span>
-          </div>
-          <div class="post-text">Ja! Stimmt.
-Mit 16 haben wir in den Städten nächtelang beim Schachspielen und Blödsinn machen darüber diskutiert, 
-wie wir mit #Wehrpflicht, #Bundeswehr, #Krieg etc. umgehen.
-Wir haben für uns einen Weg des effektivsten Widerstandes, wenn nötig, gefunden. Wir machen so etwas nie mit!</div>
-          <a href="https://bsky.app/profile/ahaachja.bsky.social/post/3n442xop25c2k" target="_blank" class="post-link">https://bsky.app/profile/ahaachja.bsky.social/post/3n442xop25c2k</a>
-        </div>
-    </div>
-    <div class="source-section">
-      <h2 class="source-title">Mastodon <span class="count">(7)</span></h2>
-      
-        <div class="post" style="border-left-color:#c77d2e">
-          <div class="post-head">
-            <span class="author">@BlumeEvolution@digitalcourage.social</span>
-            <span class="sent" style="color:#c77d2e">Kritisch</span>
-            <span class="post-date">01.12.2026, 10:10</span>
-            <span class="eng">14 Reaktionen</span>
-          </div>
-          <div class="post-text">Oha, gerade entdeckt! 🌞🙌 Das Solarpunk - Zeitenwende - Jahr 2026 ist real: Sogar der IW-Chef Michael Hüther sagte sich inzwischen öffentlich vom Versagen fossiler Konzerne &amp; Politiken los! &quot;Der Direktor des Instituts der deutschen Wirtschaft (IW), Michael Hüther, wirft Teilen der deutschen Wirtschaft vor, zu wenig Initiative zu zeigen. Besonders die Autoindustrie habe den Ausbau ihrer Kapazitäte</div>
-          <a href="https://digitalcourage.social/@BlumeEvolution/117710274786569008" target="_blank" class="post-link">https://digitalcourage.social/@BlumeEvolution/117710274786569008</a>
-        </div>
-        <div class="post" style="border-left-color:#c77d2e">
-          <div class="post-head">
-            <span class="author">@tagesschau@ard.social</span>
-            <span class="sent" style="color:#c77d2e">Kritisch</span>
-            <span class="post-date">06.12.2026, 11:00</span>
-            <span class="eng">6 Reaktionen</span>
-          </div>
-          <div class="post-text">&quot;Operationsplan Deutschland&quot;: Wenn Panzer über die Autobahn rollen Eine Eskalation an der NATO-Ostflanke würde einen massiven Truppenaufmarsch durch Deutschland zur Folge haben. In Niedersachsen informiert die Bundeswehr, was das für die Zivilgesellschaft heißt. Von T. Hildebrandt. ➡️ https://www. tagesschau.de/inland/nato-trup pen-autobahnen-100.html?at_medium=mastodon&amp;at_campaign=tagesschau.de #</div>
-          <a href="https://ard.social/@tagesschau/117738779641048354" target="_blank" class="post-link">https://ard.social/@tagesschau/117738779641048354</a>
-        </div>
-        <div class="post" style="border-left-color:#c77d2e">
-          <div class="post-head">
-            <span class="author">@heiseonline@social.heise.de</span>
-            <span class="sent" style="color:#c77d2e">Kritisch</span>
-            <span class="post-date">03.12.2026, 19:18</span>
-            <span class="eng">5 Reaktionen</span>
-          </div>
-          <div class="post-text">Bundeswehr plant Milliarden-Programm für Weltraumwaffen Die Bundesregierung plant ein Gesamtprogramm über 6,7 Milliarden Euro, um erstmals Offensivfähigkeiten im Orbit aufzubauen. https://www. heise.de/news/Bundeswehr-plant -Milliarden-Programm-fuer-Weltraumwaffen-11548465.html?wt_mc=sm.red.ho.mastodon.mastodon.md_beitraege.md_beitraege&amp;utm_source=mastodon # Bundeswehr # IT # Militär # Netzpolitik</div>
-          <a href="https://social.heise.de/@heiseonline/117723750947562476" target="_blank" class="post-link">https://social.heise.de/@heiseonline/117723750947562476</a>
-        </div>
-        <div class="post" style="border-left-color:#c77d2e">
-          <div class="post-head">
-            <span class="author">@ndaktuell@troet.cafe</span>
-            <span class="sent" style="color:#c77d2e">Kritisch</span>
-            <span class="post-date">02.12.2026, 07:00</span>
-            <span class="eng">5 Reaktionen</span>
-          </div>
-          <div class="post-text">Die # Bundeswehr fordert in # NRW 23 Liegenschaften zurück. Kommunen, die auf den Flächen Wohnungen geplant haben, werden nicht entschädigt. https://www. nd-aktuell.de/artikel/1204270. aufruestung-zeitenwende-konkret-kasernen-statt-wohnungen.html</div>
-          <a href="https://troet.cafe/@ndaktuell/117715188304481351" target="_blank" class="post-link">https://troet.cafe/@ndaktuell/117715188304481351</a>
-        </div>
-        <div class="post" style="border-left-color:#3a7d44">
-          <div class="post-head">
-            <span class="author">@heiseonline@social.heise.de</span>
-            <span class="sent" style="color:#3a7d44">Positiv</span>
-            <span class="post-date">04.12.2026, 12:51</span>
-            <span class="eng">4 Reaktionen</span>
-          </div>
-          <div class="post-text">Noch im Dezember soll der Bundestag laut Medienberichten über ein 6,7-Milliarden-Programm für militärische Fähigkeiten im All abstimmen. 🗳️ Zum Artikel: https:// heise.de/-11548465?wt_mc=sm.re d.ho.mastodon.mastodon.md_beitraege.md_beitraege&amp;utm_source=mastodon # bundeswehr # weltraum # satelliten # pistorius # dlr</div>
-          <a href="https://social.heise.de/@heiseonline/117727893005567064" target="_blank" class="post-link">https://social.heise.de/@heiseonline/117727893005567064</a>
-        </div>
-        <div class="post" style="border-left-color:#c77d2e">
-          <div class="post-head">
-            <span class="author">@tagesschau@ard.social</span>
-            <span class="sent" style="color:#c77d2e">Kritisch</span>
-            <span class="post-date">01.12.2026, 08:01</span>
-            <span class="eng">3 Reaktionen</span>
-          </div>
-          <div class="post-text">Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen Seit diesem Jahr sind Bundeswehrsoldaten in Litauen stationiert. Heute kommt Verteidigungsminister Pistorius zum Weihnachtsbesuch und zu politischen Gesprächen. Die Brigade in dem NATO-Land nahe der Grenze zu Belarus ist noch nicht komplett. ➡️ https://www. tagesschau.de/ausland/europa/p istorius-litauen-128.html?at_medium=mastodon&amp;</div>
-          <a href="https://ard.social/@tagesschau/117709764219878292" target="_blank" class="post-link">https://ard.social/@tagesschau/117709764219878292</a>
-        </div>
-        <div class="post" style="border-left-color:#b23a3a">
-          <div class="post-head">
-            <span class="author">@BlumeEvolution@digitalcourage.social</span>
-            <span class="sent" style="color:#b23a3a">Negativ</span>
-            <span class="post-date">01.12.2026, 07:21</span>
-            
-          </div>
-          <div class="post-text">@ kasimir Also, ich bin schon lange nicht mehr „optimistisch“, habe nur noch Hoffnung. Ich gehe davon aus, dass spätere Generationen die Solarpunk - Zeitenwende von 2026 als arg spät einstufen werden. Vielleicht gar als zu spät… # SolarPunk # ZeitenWende # Spät # Zeit https:// scilogs.spektrum.de/natur-des- glaubens/ungarn-serbien-brasilien-usa-von-der-algorithmischen-wutwelle-2012-zur-solarpunk-z</div>
-          <a href="https://digitalcourage.social/@BlumeEvolution/117709609031517937" target="_blank" class="post-link">https://digitalcourage.social/@BlumeEvolution/117709609031517937</a>
-        </div>
-    </div>
-    <div class="source-section">
-      <h2 class="source-title">YouTube (Bundeswehr) <span class="count">(1)</span></h2>
-      
-        <div class="post" style="border-left-color:#c77d2e">
-          <div class="post-head">
-            <span class="author">Bundeswehr</span>
-            <span class="sent" style="color:#c77d2e">Kritisch</span>
-            <span class="post-date">02.12.2026, 14:54</span>
-            
-          </div>
-          <div class="post-text">Wie werden tonnenschwere Schützenpanzer verladen? I Bundeswehr</div>
-          <a href="https://www.youtube.com/watch?v=oEr0Bwqir7A" target="_blank" class="post-link">https://www.youtube.com/watch?v=oEr0Bwqir7A</a>
-        </div>
-    </div>
-    <div class="source-section">
-      <h2 class="source-title">Augen geradeaus! <span class="count">(9)</span></h2>
-      
-        <div class="post" style="border-left-color:#c77d2e">
-          <div class="post-head">
-            <span class="author">Augen geradeaus!</span>
-            <span class="sent" style="color:#c77d2e">Kritisch</span>
-            <span class="post-date">07.12.2026, 19:07</span>
-            
-          </div>
-          <div class="post-text">Die Heeresflugabwehr ist zurück (und braucht noch was Zeit)</div>
-          <a href="https://augengeradeaus.net/2026/12/die-heeresflugabwehr-ist-zurueck-und-braucht-noch-was-zeit/" target="_blank" class="post-link">https://augengeradeaus.net/2026/12/die-heeresflugabwehr-ist-zurueck-und-braucht-noch-was-zeit/</a>
-        </div>
-        <div class="post" style="border-left-color:#3a7d44">
-          <div class="post-head">
-            <span class="author">Augen geradeaus!</span>
-            <span class="sent" style="color:#3a7d44">Positiv</span>
-            <span class="post-date">07.12.2026, 17:35</span>
-            
-          </div>
-          <div class="post-text">Ein Minister, alle Inspekteure: Planung für künftige Bundeswehr wird vorgestellt</div>
-          <a href="https://augengeradeaus.net/2026/12/ein-minister-alle-inspekteure-planung-fuer-kuenftige-bundeswehr-wird-vorgestellt/" target="_blank" class="post-link">https://augengeradeaus.net/2026/12/ein-minister-alle-inspekteure-planung-fuer-kuenftige-bundeswehr-wird-vorgestellt/</a>
-        </div>
-        <div class="post" style="border-left-color:#c77d2e">
-          <div class="post-head">
-            <span class="author">Augen geradeaus!</span>
-            <span class="sent" style="color:#c77d2e">Kritisch</span>
-            <span class="post-date">07.12.2026, 00:01</span>
-            
-          </div>
-          <div class="post-text">Umsätze der Rüstungsfirmen weltweit auf neuem Rekordhoch – KI-Unternehmen holen auf</div>
-          <a href="https://augengeradeaus.net/2026/12/umsaetze-der-ruestungsfirmen-weltweit-auf-neuem-rekordhoch-ki-unternehmen-holen-auf/" target="_blank" class="post-link">https://augengeradeaus.net/2026/12/umsaetze-der-ruestungsfirmen-weltweit-auf-neuem-rekordhoch-ki-unternehmen-holen-auf/</a>
-        </div>
-        <div class="post" style="border-left-color:#3a7d44">
-          <div class="post-head">
-            <span class="author">Augen geradeaus!</span>
-            <span class="sent" style="color:#3a7d44">Positiv</span>
-            <span class="post-date">06.12.2026, 13:22</span>
-            
-          </div>
-          <div class="post-text">Neuer deutscher Verteidigungsattache in Kiew zum Tag der ukrainischen Streitkräfte</div>
-          <a href="https://augengeradeaus.net/2026/12/neuer-deutscher-verteidigungsattache-in-kiew-zum-tag-der-ukrainischen-streitkraefte/" target="_blank" class="post-link">https://augengeradeaus.net/2026/12/neuer-deutscher-verteidigungsattache-in-kiew-zum-tag-der-ukrainischen-streitkraefte/</a>
-        </div>
-        <div class="post" style="border-left-color:#c77d2e">
-          <div class="post-head">
-            <span class="author">Augen geradeaus!</span>
-            <span class="sent" style="color:#c77d2e">Kritisch</span>
-            <span class="post-date">05.12.2026, 18:04</span>
-            
-          </div>
-          <div class="post-text">Merkposten: Russische PsyOps legen Europäern Lust auf russisches Gebiet nahe</div>
-          <a href="https://augengeradeaus.net/2026/12/merkposten-russische-psyops-legen-europaeern-lust-auf-russisches-gebiet-nahe/" target="_blank" class="post-link">https://augengeradeaus.net/2026/12/merkposten-russische-psyops-legen-europaeern-lust-auf-russisches-gebiet-nahe/</a>
-        </div>
-        <div class="post" style="border-left-color:#c77d2e">
-          <div class="post-head">
-            <span class="author">Augen geradeaus!</span>
-            <span class="sent" style="color:#c77d2e">Kritisch</span>
-            <span class="post-date">03.12.2026, 16:43</span>
-            
-          </div>
-          <div class="post-text">Lesestoff: Neue Taktik für Drohnen und Panzer in der Ukraine (u.a. finanziert von Deutschland)</div>
-          <a href="https://augengeradeaus.net/2026/12/lesestoff-neue-taktik-fuer-drohnen-und-panzer-in-der-ukraine-u-a-finanziert-von-deutschland/" target="_blank" class="post-link">https://augengeradeaus.net/2026/12/lesestoff-neue-taktik-fuer-drohnen-und-panzer-in-der-ukraine-u-a-finanziert-von-deutschland/</a>
-        </div>
-        <div class="post" style="border-left-color:#b23a3a">
-          <div class="post-head">
-            <span class="author">Augen geradeaus!</span>
-            <span class="sent" style="color:#b23a3a">Negativ</span>
-            <span class="post-date">03.12.2026, 12:57</span>
-            
-          </div>
-          <div class="post-text">Pistorius‘ Botschaft an Putin – auf Russisch: „Das ist nicht akzeptabel“ (Update: Deutschand liefert weitere Iris-T-Abfangraketen)</div>
-          <a href="https://augengeradeaus.net/2026/12/pistorius-botschaft-an-putin-auf-russisch-das-ist-nicht-akzeptabel/" target="_blank" class="post-link">https://augengeradeaus.net/2026/12/pistorius-botschaft-an-putin-auf-russisch-das-ist-nicht-akzeptabel/</a>
-        </div>
-        <div class="post" style="border-left-color:#c77d2e">
-          <div class="post-head">
-            <span class="author">Augen geradeaus!</span>
-            <span class="sent" style="color:#c77d2e">Kritisch</span>
-            <span class="post-date">02.12.2026, 19:14</span>
-            
-          </div>
-          <div class="post-text">Sicherheitshalber der Podcast #114: Die AfD: Sicherheitsrisiko für Deutschland?</div>
-          <a href="https://augengeradeaus.net/2026/12/sicherheitshalber-der-podcast-114-die-afd-sicherheitsrisiko-fuer-deutschland/" target="_blank" class="post-link">https://augengeradeaus.net/2026/12/sicherheitshalber-der-podcast-114-die-afd-sicherheitsrisiko-fuer-deutschland/</a>
-        </div>
-        <div class="post" style="border-left-color:#c77d2e">
-          <div class="post-head">
-            <span class="author">Augen geradeaus!</span>
-            <span class="sent" style="color:#c77d2e">Kritisch</span>
-            <span class="post-date">01.12.2026, 20:51</span>
-            
-          </div>
-          <div class="post-text">Rechnungshof-Bemerkung zu D-LBO: Geht noch nicht mal um die Funktechnik</div>
-          <a href="https://augengeradeaus.net/2026/12/rechnungshof-bemerkung-zu-d-lbo-geht-noch-nicht-mal-um-die-funktechnik/" target="_blank" class="post-link">https://augengeradeaus.net/2026/12/rechnungshof-bemerkung-zu-d-lbo-geht-noch-nicht-mal-um-die-funktechnik/</a>
-        </div>
-    </div>
-    <div class="source-section">
-      <h2 class="source-title">Bundeswehr Journal <span class="count">(1)</span></h2>
-      
-        <div class="post" style="border-left-color:#c77d2e">
-          <div class="post-head">
-            <span class="author">Bundeswehr Journal</span>
-            <span class="sent" style="color:#c77d2e">Kritisch</span>
-            <span class="post-date">03.12.2026, 22:42</span>
-            
-          </div>
-          <div class="post-text">GdP-Vorsitzender Kopelke zur Schieflage bei der Polizei</div>
-          <a href="https://www.bundeswehr-journal.de/2026/gdp-vorsitzender-kopelke-zur-schieflage-bei-der-polizei/" target="_blank" class="post-link">https://www.bundeswehr-journal.de/2026/gdp-vorsitzender-kopelke-zur-schieflage-bei-der-polizei/</a>
-        </div>
-    </div>
-    <div class="source-section">
-      <h2 class="source-title">ESUT Europ. Sicherheit <span class="count">(6)</span></h2>
-      
-        <div class="post" style="border-left-color:#c77d2e">
-          <div class="post-head">
-            <span class="author">ESUT Europ. Sicherheit</span>
-            <span class="sent" style="color:#c77d2e">Kritisch</span>
-            <span class="post-date">07.12.2026, 23:00</span>
-            
-          </div>
-          <div class="post-text">Russlands Libyen-Route unter Druck</div>
-          <a href="https://esut.de/2026/12/fachbeitraege/see-fachbeitraege/77325/russlands-libyen-route/" target="_blank" class="post-link">https://esut.de/2026/12/fachbeitraege/see-fachbeitraege/77325/russlands-libyen-route/</a>
-        </div>
-        <div class="post" style="border-left-color:#7a7a7a">
-          <div class="post-head">
-            <span class="author">ESUT Europ. Sicherheit</span>
-            <span class="sent" style="color:#7a7a7a">Neutral</span>
-            <span class="post-date">07.12.2026, 15:24</span>
-            
-          </div>
-          <div class="post-text">Zetros Sattelzugmaschinen für das polnische Schwertransportsystem TRASZKA</div>
-          <a href="https://esut.de/2026/12/meldungen/land/77318/zetros-traszka/" target="_blank" class="post-link">https://esut.de/2026/12/meldungen/land/77318/zetros-traszka/</a>
-        </div>
-        <div class="post" style="border-left-color:#7a7a7a">
-          <div class="post-head">
-            <span class="author">ESUT Europ. Sicherheit</span>
-            <span class="sent" style="color:#7a7a7a">Neutral</span>
-            <span class="post-date">07.12.2026, 14:15</span>
-            
-          </div>
-          <div class="post-text">Cyber Innovation Hub der Bundeswehr: „Kampfgeist trifft auf Start-up-Spirit“</div>
-          <a href="https://esut.de/2026/12/fachbeitraege/76995/weizenegger-cyber-innovation-hub/" target="_blank" class="post-link">https://esut.de/2026/12/fachbeitraege/76995/weizenegger-cyber-innovation-hub/</a>
-        </div>
-        <div class="post" style="border-left-color:#7a7a7a">
-          <div class="post-head">
-            <span class="author">ESUT Europ. Sicherheit</span>
-            <span class="sent" style="color:#7a7a7a">Neutral</span>
-            <span class="post-date">07.12.2026, 13:44</span>
-            
-          </div>
-          <div class="post-text">NSPA-Rahmenvertrag für das Aufklärungssystem Twister</div>
-          <a href="https://esut.de/2026/12/meldungen/ruestung2/77314/twister/" target="_blank" class="post-link">https://esut.de/2026/12/meldungen/ruestung2/77314/twister/</a>
-        </div>
-        <div class="post" style="border-left-color:#7a7a7a">
-          <div class="post-head">
-            <span class="author">ESUT Europ. Sicherheit</span>
-            <span class="sent" style="color:#7a7a7a">Neutral</span>
-            <span class="post-date">07.12.2026, 12:42</span>
-            
-          </div>
-          <div class="post-text">Rheinmetall liefert geschützte, hochmobile Sanitätseinrichtungen „NATO Role 2B“</div>
-          <a href="https://esut.de/2026/12/meldungen/featured/77299/rheinmetall-sanitaet/" target="_blank" class="post-link">https://esut.de/2026/12/meldungen/featured/77299/rheinmetall-sanitaet/</a>
-        </div>
-        <div class="post" style="border-left-color:#7a7a7a">
-          <div class="post-head">
-            <span class="author">ESUT Europ. Sicherheit</span>
-            <span class="sent" style="color:#7a7a7a">Neutral</span>
-            <span class="post-date">07.12.2026, 11:05</span>
-            
-          </div>
-          <div class="post-text">Endspurt für Beschaffungen 2026 eingeläutet</div>
-          <a href="https://esut.de/2026/12/meldungen/77295/endspurt-fuer-beschaffungen-2026/" target="_blank" class="post-link">https://esut.de/2026/12/meldungen/77295/endspurt-fuer-beschaffungen-2026/</a>
-        </div>
-    </div></div>
-    <div class="footer"><p>Generated by r4z0r · Quellen: Bluesky, Mastodon, Reddit, YouTube, Fachpresse · täglich aktualisiert</p></div>
-  </div>
+[Link: FlaRakPanzer IRIS-T SLS: Details zur Zweitbewaffnung und zum Nachladekonzept – Der am gestrigen Montag im Rahmen der Neuaufstellung der Heeresflugabwehr in Lüneburg erstmals präsentierte FlaRakPanzer IRIS-T SLS wird neben vier Boden-Luft-Raketen von Diehl auch eine separate Waff...]</div></details><a href="https://bsky.app/profile/hartpunkt.bsky.social/post/3n45mbryqbk2n" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b2" style="border-left-color:#9e9e9e"><div class="head"><span class="author">@seberb.bsky.social</span><span>08.12.2026 19:32</span><span>14 Reaktionen</span><span>[2]</span></div><div class="summary">Auch die Bundeswehr zog damals Konsequenzen und beschloss, den Hauptmann der Reserve nicht mehr zu Übungen heranzuziehen, da sonst das Ansehen der Bundeswehr „ernstlich“ gefährdet würde. Willer hatte nach seiner Tätigkeit als Soldat auf Zeit an 15 Reserveübungen (344 Tage) teilgenommen.</div><a href="https://bsky.app/profile/seberb.bsky.social/post/3n46ibzmhz22i" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b3" style="border-left-color:#9e9e9e"><div class="head"><span class="author">@hartpunkt.bsky.social</span><span>08.12.2026 12:33</span><span>14 Reaktionen</span><span>[3]</span></div><div class="summary">Die Bundeswehr beschafft 248 weitere CAVS-6×6-Radpanzer des finnischen Rüstungskonzerns Patria. Dazu wurde eine in dem im Dezember 2025 geschlossenen Rahmenvertrag enthaltene Option ausgelöst.
+
+<a href="https://www.hartpunkt.de/cavs-deutschland-beschafft-248-weitere-patria-radpanzer/" target="_blank" rel="noopener">hartpunkt.de/cavs-deutschland-beschafft-248-wei…</a>
+
+[Link: CAVS – …</div><details><summary>Originaltext</summary><div class="orig">Die Bundeswehr beschafft 248 weitere CAVS-6×6-Radpanzer des finnischen Rüstungskonzerns Patria. Dazu wurde eine in dem im Dezember 2025 geschlossenen Rahmenvertrag enthaltene Option ausgelöst.
+
+<a href="https://www.hartpunkt.de/cavs-deutschland-beschafft-248-weitere-patria-radpanzer/" target="_blank" rel="noopener">hartpunkt.de/cavs-deutschland-beschafft-248-wei…</a>
+
+[Link: CAVS – Deutschland beschafft 248 weitere Patria-Radpanzer – Die Bundeswehr beschafft 248 weitere CAVS-6×6-Radpanzer des finnischen Rüstungskonzerns Patria.]</div></details><a href="https://bsky.app/profile/hartpunkt.bsky.social/post/3n45quq2x7s2n" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b4" style="border-left-color:#9e9e9e"><div class="head"><span class="author">@seberb.bsky.social</span><span>08.12.2026 19:32</span><span>13 Reaktionen</span><span>[4]</span></div><div class="summary">Und das sind die Entscheidungen des Verwaltungsgerichts Magdeburg zu Felix Willer (Beschäftigung und Bundeswehr): 5 A 118/20 MD &amp; 5 A 143/20 MD</div><a href="https://bsky.app/profile/seberb.bsky.social/post/3n46ic2zqas2i" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b6" style="border-left-color:#9e9e9e"><div class="head"><span class="author">@pumuckel-2te.bsky.social</span><span>08.12.2026 17:44</span><span>5 Reaktionen</span><span>[6]</span></div><div class="summary">Zuvor hatte die Bundeswehr im Oktober – im Rahmen multinationaler Übungen zur Drohnenkriegsführung – das ukrainische Gefechtsführungssystem „DELTA“ erprobt; nun ist geplant, dessen Integration in die Bundeswehr zu …</div><details><summary>Originaltext</summary><div class="orig">Zuvor hatte die Bundeswehr im Oktober – im Rahmen multinationaler Übungen zur Drohnenkriegsführung – das ukrainische Gefechtsführungssystem „DELTA“ erprobt; nun ist geplant, dessen Integration in die Bundeswehr zu prüfen.
+
+<a href="https://united24media.com/world/germany-to-help-ukraine-identify-targets-inside-russia-and-send-intelligence-specialists-to-ukraine-25001" target="_blank" rel="noopener">united24media.com/world/germany-to-help-ukraine…</a>
+
+[Link: Germany to Help Ukraine Identify Targets Inside Russia—and Send Intelligence Specialists to Ukraine – German law will let the BND give Ukraine coordinates of Russian targets from 2027, with oversight by the Independent Control Council.]</div></details><a href="https://bsky.app/profile/pumuckel-2te.bsky.social/post/3n46cbwlzzl2w" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b9" style="border-left-color:#9e9e9e"><div class="head"><span class="author">@pumuckel-2te.bsky.social</span><span>08.12.2026 17:44</span><span>4 Reaktionen</span><span>[9]</span></div><div class="summary">Es wird erwartet, dass sich Angehörige der Bundeswehr, vorwiegend des Cyber- und Informationsdienstes (CIR), an der Initiative beteiligen werden. Sie würden vorübergehend zum Bundesnachrichtendienst (BND) versetzt, um an nachrichtendienstlichen Operationen in der Ukraine teilzunehmen.</div><a href="https://bsky.app/profile/pumuckel-2te.bsky.social/post/3n46cbwlx3n2w" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b11" style="border-left-color:#9e9e9e"><div class="head"><span class="author">@pumuckel-2te.bsky.social</span><span>08.12.2026 17:44</span><span>3 Reaktionen</span><span>[11]</span></div><div class="summary">Deutschland verfolgt hingegen einen vorsichtigeren Ansatz. Weder die Bundeswehr noch der BND haben ukrainische Einheiten direkt bei Kampfeinsätzen unterstützt, und der Einsatz deutschen Militärpersonals in einer solchen Funktion würde die Zustimmung des Parlaments erfordern.</div><a href="https://bsky.app/profile/pumuckel-2te.bsky.social/post/3n46cbwly2x2w" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b12" style="border-left-color:#9e9e9e"><div class="head"><span class="author">@unterstuetzung.bundeswehr.de</span><span>08.12.2026 11:09</span><span>3 Reaktionen</span><span>[12]</span></div><div class="summary">🇩🇪🇮🇱Generalmajor Jochen Deuer, Kommandeur des Logistikkommandos der #Bundeswehr war mit einer Delegation für Fachgespräche in Israel. Themen dabei: Transportdrohnen für logistische Aufgaben, innovative Fahrzeugtechnik und zukünftige Kooperationen bei Ausbildungen, Lehrgängen und gemeinsamen Übungen.</div><a href="https://bsky.app/profile/unterstuetzung.bundeswehr.de/post/3n45m6uytr225" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b13" style="border-left-color:#9e9e9e"><div class="head"><span class="author">@angiestone.graysky.social</span><span>08.12.2026 16:19</span><span>1 Reaktionen</span><span>[13]</span></div><div class="summary">7 Jahre alte Compilation von Videos des Bundeswehr-Kanals. Vermeintlich alt, wenn ich immer wieder auf unsere Heli-Staffeln hinweise. Die sind hier prächtig im Bild. Unsere Helis gehören zu den besten der Welt - nach allem, was man bei internationalen Flugshows an Kommentaren so hört.</div><details><summary>Originaltext</summary><div class="orig">7 Jahre alte Compilation von Videos des Bundeswehr-Kanals. Vermeintlich alt, wenn ich immer wieder auf unsere Heli-Staffeln hinweise. Die sind hier prächtig im Bild. Unsere Helis gehören zu den besten der Welt - nach allem, was man bei internationalen Flugshows an Kommentaren so hört. JUST WATCH!
+
+[Link: Seven Nation Army Can&#x27;t Stop The German Luftwaffe. – YouTube video by marvz]</div></details><a href="https://bsky.app/profile/angiestone.graysky.social/post/3n465jf2tok2n" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div></div><div class="source-section"><h2 class="source-title">Mastodon <span class="count">(5)</span></h2><div class="card" id="b5" style="border-left-color:#9e9e9e"><div class="head"><span class="author">@tagesschau@ard.social</span><span>06.12.2026 11:00</span><span>6 Reaktionen</span><span>[5]</span></div><div class="summary">&quot;Operationsplan Deutschland&quot;: Wenn Panzer über die Autobahn rollen
+
+Eine Eskalation an der NATO-Ostflanke würde einen massiven Truppenaufmarsch durch Deutschland zur Folge haben. In Niedersachsen informiert die Bundeswehr, was das für die Zivilgesellschaft heißt. Von T.</div><details><summary>Originaltext</summary><div class="orig">&quot;Operationsplan Deutschland&quot;: Wenn Panzer über die Autobahn rollen
+
+Eine Eskalation an der NATO-Ostflanke würde einen massiven Truppenaufmarsch durch Deutschland zur Folge haben. In Niedersachsen informiert die Bundeswehr, was das für die Zivilgesellschaft heißt. Von T. Hildebrandt.
+
+➡️ <a href="https://www.tagesschau.de/inland/nato-truppen-autobahnen-100.html" target="_blank" rel="noopener">tagesschau.de/inland/nato-truppen-autobahnen-10…</a>
+
+#Bundeswehr #NATO #Autobahnen
+
+[Link: &quot;Operationsplan Deutschland&quot;: Wenn Panzer über die Autobahn rollen – Eine Eskalation an der NATO-Ostflanke würde einen massiven Truppenaufmarsch durch Deutschland zur Folge haben. In Niedersachsen informiert die Bundeswehr, was das für die Zivilgesellschaft heißt.]</div></details><a href="https://ard.social/@tagesschau/117738779641048354" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b7" style="border-left-color:#9e9e9e"><div class="head"><span class="author">@heiseonline@social.heise.de</span><span>03.12.2026 19:18</span><span>5 Reaktionen</span><span>[7]</span></div><div class="summary">Bundeswehr plant Milliarden-Programm für Weltraumwaffen
+
+Die Bundesregierung plant ein Gesamtprogramm über 6,7 Milliarden Euro, um erstmals Offensivfähigkeiten im Orbit aufzubauen.
+
+<a href="https://www.heise.de/news/Bundeswehr-plant-Milliarden-Programm-fuer-Weltraumwaffen-11548465.html" target="_blank" rel="noopener">heise.de/news/Bundeswehr-plant-Milliarden-Progr…</a>
+
+#Bundeswehr #IT …</div><details><summary>Originaltext</summary><div class="orig">Bundeswehr plant Milliarden-Programm für Weltraumwaffen
+
+Die Bundesregierung plant ein Gesamtprogramm über 6,7 Milliarden Euro, um erstmals Offensivfähigkeiten im Orbit aufzubauen.
+
+<a href="https://www.heise.de/news/Bundeswehr-plant-Milliarden-Programm-fuer-Weltraumwaffen-11548465.html" target="_blank" rel="noopener">heise.de/news/Bundeswehr-plant-Milliarden-Progr…</a>
+
+#Bundeswehr #IT #Militär #Netzpolitik #Raumfahrt #Russland #Satellit #news
+
+[Link: Bundeswehr plant Milliarden-Programm für Weltraumwaffen – Die Bundesregierung plant ein Gesamtprogramm über 6,7 Milliarden Euro, um erstmals Offensivfähigkeiten im Orbit aufzubauen.]</div></details><a href="https://social.heise.de/@heiseonline/117723750947562476" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b8" style="border-left-color:#9e9e9e"><div class="head"><span class="author">@ndaktuell@troet.cafe</span><span>02.12.2026 07:00</span><span>5 Reaktionen</span><span>[8]</span></div><div class="summary">Die #Bundeswehr fordert in #NRW 23 Liegenschaften zurück. Kommunen, die auf den Flächen Wohnungen geplant haben, werden nicht entschädigt. <a href="https://www.nd-aktuell.de/artikel/1204270.aufruestung-zeitenwende-konkret-kasernen-statt-wohnungen.html" target="_blank" rel="noopener">nd-aktuell.de/artikel/1204270.aufruestung-zeite…</a>
+
+[Link: »Zeitenwende konkret« – Kasernen, statt …</div><details><summary>Originaltext</summary><div class="orig">Die #Bundeswehr fordert in #NRW 23 Liegenschaften zurück. Kommunen, die auf den Flächen Wohnungen geplant haben, werden nicht entschädigt. <a href="https://www.nd-aktuell.de/artikel/1204270.aufruestung-zeitenwende-konkret-kasernen-statt-wohnungen.html" target="_blank" rel="noopener">nd-aktuell.de/artikel/1204270.aufruestung-zeite…</a>
+
+[Link: »Zeitenwende konkret« – Kasernen, statt Wohnungen – Die Bundeswehr fordert in NRW 23 Liegenschaften zurück. Kommunen, die auf den Flächen Wohnungen geplant haben, werden nicht entschädigt.]</div></details><a href="https://troet.cafe/@ndaktuell/117715188304481351" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b10" style="border-left-color:#9e9e9e"><div class="head"><span class="author">@heiseonline@social.heise.de</span><span>04.12.2026 12:51</span><span>4 Reaktionen</span><span>[10]</span></div><div class="summary">Noch im Dezember soll der Bundestag laut Medienberichten über ein 6,7-Milliarden-Programm für militärische Fähigkeiten im All abstimmen. 🗳️
+
+Zum Artikel: <a href="https://heise.de/-11548465" target="_blank" rel="noopener">heise.de/-11548465</a>
+
+#bundeswehr #weltraum #satelliten #pistorius #dlr</div><a href="https://social.heise.de/@heiseonline/117727893005567064" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b14" style="border-left-color:#9e9e9e"><div class="head"><span class="author">@heiseonline@social.heise.de</span><span>08.12.2026 10:40</span><span>1 Reaktionen</span><span>[14]</span></div><div class="summary">Neue Befugnisse: BND rüstet für Cyberoperationen in der Ukraine
+
+Bald darf der BND selbst operativ tätig werden. Dafür plant der Auslandsgeheimdienst laut einem Bericht Einsätze mit ukrainischen Cyber- und …</div><details><summary>Originaltext</summary><div class="orig">Neue Befugnisse: BND rüstet für Cyberoperationen in der Ukraine
+
+Bald darf der BND selbst operativ tätig werden. Dafür plant der Auslandsgeheimdienst laut einem Bericht Einsätze mit ukrainischen Cyber- und Drohneneinheiten.
+
+<a href="https://www.heise.de/news/Neue-Befugnisse-BND-ruestet-fuer-Cyberoperationen-in-der-Ukraine-11552728.html" target="_blank" rel="noopener">heise.de/news/Neue-Befugnisse-BND-ruestet-fuer-…</a>
+
+#BND #Bundeswehr #Drohnen #Netzpolitik #Russland #UkraineKrieg #news
+
+[Link: Neue Befugnisse: BND rüstet für Cyberoperationen in der Ukraine – Bald darf der BND selbst operativ tätig werden. Dafür plant der Auslandsgeheimdienst laut einem Bericht Einsätze mit ukrainischen Cyber- und Drohneneinheiten.]</div></details><a href="https://social.heise.de/@heiseonline/117750025654992734" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div></div><div class="source-section"><h2 class="source-title">Augen geradeaus! <span class="count">(9)</span></h2><div class="card" id="b15" style="border-left-color:#9e9e9e"><div class="head"><span class="author">T.Wiegold</span><span>08.12.2026 14:40</span><span>[15]</span></div><div class="title">Kriegsministerium bremst den Weihnachtsmann. Weil, die Kanadier.</div><div class="summary">Seit dem Start des (unabhängigen) Augen geradeaus! im Jahr 2010 ist es eine Weihnachtstradition auch hier: Das North American Aerospace Defense Command (NORAD), eine gemeinsame Luftverteidigungseinrichtung der USA und Kanadas, startet jedes Jahr seine Mission, den Flug des Weihnachtsmannes am …</div><details><summary>Originaltext</summary><div class="orig">Seit dem Start des (unabhängigen) Augen geradeaus! im Jahr 2010 ist es eine Weihnachtstradition auch hier: Das North American Aerospace Defense Command (NORAD), eine gemeinsame Luftverteidigungseinrichtung der USA und Kanadas, startet jedes Jahr seine Mission, den Flug des Weihnachtsmannes am Weihnachtsabend abzusichern. Über Jahrzehnte wurde das vom Militär beider Länder groß inszeniert. In diesem Jahr findet fast gar nichts statt. Vermutlich, weil US-Kriegsminister Pete Hegseth den Kontakt mit dem ungeliebten Nachbarn Kanada einschränken will. Der Reihe nach. NORAD tracks Santa,</div></details><a href="https://augengeradeaus.net/2026/12/kriegsministerium-bremst-den-weihnachtsmann-weil-die-kanadier/" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b19" style="border-left-color:#9e9e9e"><div class="head"><span class="author">T.Wiegold</span><span>07.12.2026 19:07</span><span>[19]</span></div><div class="title">Die Heeresflugabwehr ist zurück (und braucht noch was Zeit) [Update: Reden Breuer und Freuding]</div><div class="summary">Fast 15 Jahre nach der Auflösung der Heeresflugabwehrtruppe hat das Deutsche Heer damit begonnen, diese Fähigkeit wieder aufzubauen. In Lüneburg stellten Verteidigungsminister Boris Pistorius, Generalinspekteur Carsten Breuer und Heeresinspekteur Christian Freuding die Truppengattung wieder neu …</div><details><summary>Originaltext</summary><div class="orig">Fast 15 Jahre nach der Auflösung der Heeresflugabwehrtruppe hat das Deutsche Heer damit begonnen, diese Fähigkeit wieder aufzubauen. In Lüneburg stellten Verteidigungsminister Boris Pistorius, Generalinspekteur Carsten Breuer und Heeresinspekteur Christian Freuding die Truppengattung wieder neu auf. Bis sie voll einsatzbereit ist, dürfte es aber noch Jahre dauern. Die frühere Heeresflugabwehr war im März 2012 aufgelöst worden. Damals wurden auch die Gepard-Flugabwehrkanonenpanzer außer Dienst gestellt, die ein Jahrzehnt später in der Ukraine ihre Bedeutung für die Luftverteidigung beweisen sollten. Beim Aufstellungsappell</div></details><a href="https://augengeradeaus.net/2026/12/die-heeresflugabwehr-ist-zurueck-und-braucht-noch-was-zeit/" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b20" style="border-left-color:#9e9e9e"><div class="head"><span class="author">T.Wiegold</span><span>07.12.2026 17:35</span><span>[20]</span></div><div class="title">Ein Minister, alle Inspekteure: Planung für künftige Bundeswehr wird vorgestellt</div><div class="summary">Das wird spannend am kommenden Mittwoch: Wie die Bundeswehr der Zukunft aussehen soll, und vielleicht sogar wo sie künftig stationiert sein wird – das will die Spitze von Verteidigungsministerium und Streitkräften öffentlich vorstellen.</div><details><summary>Originaltext</summary><div class="orig">Das wird spannend am kommenden Mittwoch: Wie die Bundeswehr der Zukunft aussehen soll, und vielleicht sogar wo sie künftig stationiert sein wird – das will die Spitze von Verteidigungsministerium und Streitkräften öffentlich vorstellen. Bei der Pressekonferenz zu, so der offizielle Titel, Maßnahmen zur Umsetzung des Fähigkeitsprofils der Bundeswehr werden gleich acht Männer auf dem Podium sitzen: Verteidigungsminister Boris Pistorius; Generalinspekteur Carsten Breuer; die Inspekteure von Heer, Christian Freuding; Luftwaffe, Holger Neumann; Marine, Wilhelm Tobias Abry; Cyber- und Informationsraum, Thomas Daum;</div></details><a href="https://augengeradeaus.net/2026/12/ein-minister-alle-inspekteure-planung-fuer-kuenftige-bundeswehr-wird-vorgestellt/" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b24" style="border-left-color:#9e9e9e"><div class="head"><span class="author">T.Wiegold</span><span>07.12.2026 00:01</span><span>[24]</span></div><div class="title">Umsätze der Rüstungsfirmen weltweit auf neuem Rekordhoch – KI-Unternehmen holen auf</div><div class="summary">Der Höhenflug der Rüstungsindustrie weltweit hält unvermindert an. I m vergangenen Jahr stiegen die Umsätze der größten Unternehmen für Rüstungsgüter und Dienstleistungen für Streitkräfte um 7,7 Prozent auf 766 Milliarden US-Dollar – die höchste Zahl, die das Stockholmer Friedensforschungsinstitut …</div><details><summary>Originaltext</summary><div class="orig">Der Höhenflug der Rüstungsindustrie weltweit hält unvermindert an. I m vergangenen Jahr stiegen die Umsätze der größten Unternehmen für Rüstungsgüter und Dienstleistungen für Streitkräfte um 7,7 Prozent auf 766 Milliarden US-Dollar – die höchste Zahl, die das Stockholmer Friedensforschungsinstitut SIPRI bei seiner jährlichen Statistik bislang ermittelte. Über die vergangenen zehn Jahre stiegen diese Umsätze um fast ein Drittel. Zum Vergleich: In absoluten Zahlen registrierte SIPRI noch 2017 Umsätze von lediglich 374,8 Milliarden US-Dollar. Ein wesentlicher Treiber der steigenden Umsätze war</div></details><a href="https://augengeradeaus.net/2026/12/umsaetze-der-ruestungsfirmen-weltweit-auf-neuem-rekordhoch-ki-unternehmen-holen-auf/" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b25" style="border-left-color:#9e9e9e"><div class="head"><span class="author">T.Wiegold</span><span>06.12.2026 13:22</span><span>[25]</span></div><div class="title">Neuer deutscher Verteidigungsattache in Kiew zum Tag der ukrainischen Streitkräfte</div><div class="summary">Auch das fürs Archiv: Der Instagram-Auftritt des neuen deutschen Verteidigungsattachés in der Ukraine, Brigadegeneral Ulrich Meyfeld, zum Tag der ukrainischen Streitkräfte ist bemerkenswert: Das Video gibt es am (heutigen) Sonntag auf Instagram und auch auf BlueSky.</div><details><summary>Originaltext</summary><div class="orig">Auch das fürs Archiv: Der Instagram-Auftritt des neuen deutschen Verteidigungsattachés in der Ukraine, Brigadegeneral Ulrich Meyfeld, zum Tag der ukrainischen Streitkräfte ist bemerkenswert: Das Video gibt es am (heutigen) Sonntag auf Instagram und auch auf BlueSky. Meyfeld ist der erste Attaché in Kiew im Rang eines Brigadegenerals und hat sein Amt im Oktober angetreten. (Einbetten von Instagram scheint deaktiviert; und hier als Video einstellen ist schon aus urheberrechtlichen Gründen nicht so einfach)</div></details><a href="https://augengeradeaus.net/2026/12/neuer-deutscher-verteidigungsattache-in-kiew-zum-tag-der-ukrainischen-streitkraefte/" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b26" style="border-left-color:#9e9e9e"><div class="head"><span class="author">T.Wiegold</span><span>05.12.2026 18:04</span><span>[26]</span></div><div class="title">Merkposten: Russische PsyOps legen Europäern Lust auf russisches Gebiet nahe</div><div class="summary">Ich schreibe das hier mal rein, damit die – erwartbare – Behauptung im nächsten Jahr, Europa habe doch längst einen Krieg gegen Russland vorbereitet, nicht so einfach von (deutschen) Extremisten verbreitet werden kann: Unter Berufung auf ein angebliches Gespräch des französischen Präsidenten mit …</div><details><summary>Originaltext</summary><div class="orig">Ich schreibe das hier mal rein, damit die – erwartbare – Behauptung im nächsten Jahr, Europa habe doch längst einen Krieg gegen Russland vorbereitet, nicht so einfach von (deutschen) Extremisten verbreitet werden kann: Unter Berufung auf ein angebliches Gespräch des französischen Präsidenten mit dem britischen Premierminister werfen Moskauer Quellen genau das den europäischen Ländern vor. Exemplarisch zeigt sich das Vorgehen in den Worten von Kreml-Sprecher Dmitri Peskow, der von der russischen Agentur TASS wiedergegeben wird: Talks with European representatives on</div></details><a href="https://augengeradeaus.net/2026/12/merkposten-russische-psyops-legen-europaeern-lust-auf-russisches-gebiet-nahe/" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b28" style="border-left-color:#9e9e9e"><div class="head"><span class="author">T.Wiegold</span><span>03.12.2026 16:43</span><span>[28]</span></div><div class="title">Lesestoff: Neue Taktik für Drohnen und Panzer in der Ukraine (u.a. finanziert von Deutschland)</div><div class="summary">Für die Interessenten an Taktik-Debatten: Die New York Times hat aufgeschrieben, wie zwei Kommandeure der Ukraine an der Front die Taktik des Einsatzes von Drohnen und auch Panzern (ja, Kampfpanzern) anscheined neu entwickelt haben. Nicht zuletzt mit massiver deutscher (finanzieller) Unterstützung.</div><details><summary>Originaltext</summary><div class="orig">Für die Interessenten an Taktik-Debatten: Die New York Times hat aufgeschrieben, wie zwei Kommandeure der Ukraine an der Front die Taktik des Einsatzes von Drohnen und auch Panzern (ja, Kampfpanzern) anscheined neu entwickelt haben. Nicht zuletzt mit massiver deutscher (finanzieller) Unterstützung. Der ganze Text hier: Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan Zwei Zitate aus der Geschichte:After testing and refining tactics across various battles, they [the two commanders] say they have found a promising</div></details><a href="https://augengeradeaus.net/2026/12/lesestoff-neue-taktik-fuer-drohnen-und-panzer-in-der-ukraine-u-a-finanziert-von-deutschland/" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b29" style="border-left-color:#9e9e9e"><div class="head"><span class="author">T.Wiegold</span><span>03.12.2026 12:57</span><span>[29]</span></div><div class="title">Pistorius‘ Botschaft an Putin – auf Russisch: „Das ist nicht akzeptabel“ (Update: Deutschand liefert weitere Iris-T-Abfangraketen)</div><div class="summary">Einen Tag nach dem russischen Drohnenangriff auf die ukrainische Hauptstadt Kiew, bei dem auch die deutsche Botschaft in Mitleidenschaft gezogen wurde, hat sich Verteidigungsminister Boris Pistorius direkt an den russischen Präsidenten Wladimir Putin gewandt.</div><details><summary>Originaltext</summary><div class="orig">Einen Tag nach dem russischen Drohnenangriff auf die ukrainische Hauptstadt Kiew, bei dem auch die deutsche Botschaft in Mitleidenschaft gezogen wurde, hat sich Verteidigungsminister Boris Pistorius direkt an den russischen Präsidenten Wladimir Putin gewandt. Direkt an Putin gerichtet sagte der deutsche Politiker in Berlin auf Russisch: Das ist nicht akzeptabel. Die Äußerung von Pistorius dazu auf eine Frage bei der gemeinsamen Pressekonferenz mit dem estnischen Verteidigungsminister Martin Herem am (heutigen) Donnerstag, mit der Aussage auf Russisch und der direkt folgenden</div></details><a href="https://augengeradeaus.net/2026/12/pistorius-botschaft-an-putin-auf-russisch-das-ist-nicht-akzeptabel/" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b30" style="border-left-color:#9e9e9e"><div class="head"><span class="author">T.Wiegold</span><span>02.12.2026 19:14</span><span>[30]</span></div><div class="title">Sicherheitshalber der Podcast #114: Die AfD: Sicherheitsrisiko für Deutschland?</div><div class="summary">Sicherheitshalber ist der Podcast zur sicherheitspolitischen Lage in Deutschland, Europa und der Welt. In Folge 114 diskutieren Ulrike Franke, Frank Sauer, Carlo Masala und ich mit Elvira Rosert den hypothetischen Fall einer AfD-geführten Bundesregierung.</div><details><summary>Originaltext</summary><div class="orig">Sicherheitshalber ist der Podcast zur sicherheitspolitischen Lage in Deutschland, Europa und der Welt. In Folge 114 diskutieren Ulrike Franke, Frank Sauer, Carlo Masala und ich mit Elvira Rosert den hypothetischen Fall einer AfD-geführten Bundesregierung. Welche sicherheitspolitischen Auswirkungen hätte das? Die Programmatik der AfD ist in sich extrem widersprüchlich. Trotzdem versuchen wir, gemeinsam mit Elvira eine Schneise hindurch zu schlagen und folgende Fragen zu beantworten: Wie würden sich die Beziehungen zu Russland entwickeln? Was würde eine AfD-geführte Bundesregierung für NATO und</div></details><a href="https://augengeradeaus.net/2026/12/sicherheitshalber-der-podcast-114-die-afd-sicherheitsrisiko-fuer-deutschland/" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div></div><div class="source-section"><h2 class="source-title">ESUT Europ. Sicherheit <span class="count">(6)</span></h2><div class="card" id="b16" style="border-left-color:#9e9e9e"><div class="head"><span class="author">ES&amp;#38;T Redaktion</span><span>08.12.2026 08:57</span><span>[16]</span></div><div class="title">Erstes Los komplett: Fünfte P-8A Poseidon in Nordholz gelandet</div><div class="summary">Mit der Landung des fünften Seefernaufklärers des Typs Boeing P-8A Poseidon beim Marinefliegergeschwader 3 „Graf Zeppelin“ in Nordholz hat die … <a href="https://esut.de/2026/12/meldungen/77347/p-8a-nordholz-gelandet/" target="_blank" rel="noopener">esut.de/2026/12/meldungen/77347/p-8a-nordholz-g…</a></div><a href="https://esut.de/2026/12/meldungen/77347/p-8a-nordholz-gelandet/" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b17" style="border-left-color:#9e9e9e"><div class="head"><span class="author">ES&amp;#38;T Redaktion</span><span>08.12.2026 08:34</span><span>[17]</span></div><div class="title">Troposcatter-Systeme für TaWAN bestellt</div><div class="summary">Die JK Defence &amp; Security Products GmbH aus Kempen hat am 10. November den Abschluss eines Vertrags mit dem Bundesamt … <a href="https://esut.de/2026/12/meldungen/77343/troposcatter-fuer-tawan-bestellt/" target="_blank" rel="noopener">esut.de/2026/12/meldungen/77343/troposcatter-fu…</a></div><a href="https://esut.de/2026/12/meldungen/77343/troposcatter-fuer-tawan-bestellt/" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b18" style="border-left-color:#9e9e9e"><div class="head"><span class="author">Thomas Liebe</span><span>07.12.2026 23:00</span><span>[18]</span></div><div class="title">Russlands Libyen-Route unter Druck</div><div class="summary">Ein Konvoi in Bengasi festgesetzt, das Begleitschiff versenkt, ein zweiter Verband auf dem Rückweg in die Ostsee: Der ukrainische Drohnenschlag … <a href="https://esut.de/2026/12/fachbeitraege/see-fachbeitraege/77325/russlands-libyen-route/" target="_blank" rel="noopener">esut.de/2026/12/fachbeitraege/see-fachbeitraege…</a></div><a href="https://esut.de/2026/12/fachbeitraege/see-fachbeitraege/77325/russlands-libyen-route/" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b21" style="border-left-color:#9e9e9e"><div class="head"><span class="author">Thomas Liebe</span><span>07.12.2026 15:24</span><span>[21]</span></div><div class="title">Zetros Sattelzugmaschinen für das polnische Schwertransportsystem TRASZKA</div><div class="summary">Die polnischen Streitkräfte erhalten geländegängige Mercedes-Benz Zetros-Sattelzugmaschinen von Daimler Truck. Die Fahrzeuge bilden zusammen mit Tiefladern des polnischen Herstellers Dobrowolski … <a href="https://esut.de/2026/12/meldungen/land/77318/zetros-traszka/" target="_blank" rel="noopener">esut.de/2026/12/meldungen/land/77318/zetros-tra…</a></div><a href="https://esut.de/2026/12/meldungen/land/77318/zetros-traszka/" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b22" style="border-left-color:#9e9e9e"><div class="head"><span class="author">Florian Pfitzner</span><span>07.12.2026 14:15</span><span>[22]</span></div><div class="title">Cyber Innovation Hub der Bundeswehr: „Kampfgeist trifft auf Start-up-Spirit“</div><div class="summary">Sven Weizenegger vom Cyber Innovation Hub der Bundeswehr erklärt im Gespräch mit Europäische Sicherheit &amp; Technik die tägliche Arbeit seines … <a href="https://esut.de/2026/12/fachbeitraege/76995/weizenegger-cyber-innovation-hub/" target="_blank" rel="noopener">esut.de/2026/12/fachbeitraege/76995/weizenegger…</a></div><a href="https://esut.de/2026/12/fachbeitraege/76995/weizenegger-cyber-innovation-hub/" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div><div class="card" id="b23" style="border-left-color:#9e9e9e"><div class="head"><span class="author">Thomas Liebe</span><span>07.12.2026 13:44</span><span>[23]</span></div><div class="title">NSPA-Rahmenvertrag für das Aufklärungssystem Twister</div><div class="summary">Quantum Systems hat von der NATO-Agentur für Unterstützung und Beschaffung (NSPA) im Rahmen des Programms „Alliance Ground Surveillance“ (AGS) und … <a href="https://esut.de/2026/12/meldungen/ruestung2/77314/twister/" target="_blank" rel="noopener">esut.de/2026/12/meldungen/ruestung2/77314/twister/</a></div><a href="https://esut.de/2026/12/meldungen/ruestung2/77314/twister/" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div></div><div class="source-section"><h2 class="source-title">Bundeswehr Journal <span class="count">(1)</span></h2><div class="card" id="b27" style="border-left-color:#9e9e9e"><div class="head"><span class="author">rpm</span><span>03.12.2026 22:42</span><span>[27]</span></div><div class="title">GdP-Vorsitzender Kopelke zur Schieflage bei der Polizei</div><div class="summary">Berlin. Jochen Kopelke, seit September 2022 Bundesvorsitzender der Gewerkschaft der Polizei (GdP), warnt in einem Gespräch mit dem Ereignis- und Dokumentationskanal phoenix vor einem zunehmenden Ungleichgewicht bei der Polizei.</div><details><summary>Originaltext</summary><div class="orig">Berlin. Jochen Kopelke, seit September 2022 Bundesvorsitzender der Gewerkschaft der Polizei (GdP), warnt in einem Gespräch mit dem Ereignis- und Dokumentationskanal phoenix vor einem zunehmenden Ungleichgewicht bei der Polizei. Im Sendeformat phoenix vor Ort stellte Kopelke die These auf: „Je reicher das Bundesland, desto besser die Sicherheit.“ Angesichts der zunehmenden Aufgaben der Polizei fordert der GdP-Chef, endlich auch über die Entlastung der Kräfte und eine längst überfällige Verteilung der Ressourcen zu diskutieren. „Wenn in Frankfurt die Innenstadt brennt, aber wir am selben Tag Fußballspiele beschützen Anzeige Der WiSENT 2 ist die weltweit modernste multifunktionale Fahrzeugplattform auf Fahrgestell-Basis Kampfpanzer Leopard 2. Mit dem WiSENT 2 bietet die FFG ein Unterstützungsfahrzeug, das speziell für aktuelle Anforderungen und Einsatzszenarien entwickelt wurde. Weitere Informationen: <a href="https://www.ffg-flensburg.de/de/produkte/ffg-entwicklungen/wisent-2/" target="_blank" rel="noopener">ffg-flensburg.de/de/produkte/ffg-entwicklungen/…</a>. müssen, fehlen in der Republik Polizisten“, sagte Kopelke im phoenix-Interview. Hier würden „Millionen Arbeitsstunden in ein Alltagssportevent“ investiert, so seine Kritik. Auch der Themenkomplex „Migration und Abschiebung“ seien Aufgabe der Länder, der Ausländerbehörden und des Bundesamtes für Migration. „Dass da auf die Polizei zurückgegriffen wird, während wir religiöse Einzeltäter oder Terrorgruppen bekämpfen sollen, passt nicht zusammen“, meinte der Gewerkschafter. Sorgenvoller Blick auf die denkbare politis</div></details><a href="https://www.bundeswehr-journal.de/2026/gdp-vorsitzender-kopelke-zur-schieflage-bei-der-polizei/" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div></div><div class="source-section"><h2 class="source-title">YouTube (Bundeswehr) <span class="count">(1)</span></h2><div class="card" id="b31" style="border-left-color:#9e9e9e"><div class="head"><span class="author">Bundeswehr</span><span>02.12.2026 14:54</span><span>[31]</span></div><div class="title">Wie werden tonnenschwere Schützenpanzer verladen? I Bundeswehr</div><div class="summary">Die Panzergrenadierbrigade 37 „Freistaat Sachsen“ verlegt mit rund 1.800 Soldatinnen und Soldaten und mehr als 750 Fahrzeugen innerhalb weniger Tage an die NATO-Ostflanke, um dort ihre Einsatzbereitschaft als Teil der Landstreitkräfte zu demonstrieren.</div><details><summary>Originaltext</summary><div class="orig">Die Panzergrenadierbrigade 37 „Freistaat Sachsen“ verlegt mit rund 1.800 Soldatinnen und Soldaten und mehr als 750 Fahrzeugen innerhalb weniger Tage an die NATO-Ostflanke, um dort ihre Einsatzbereitschaft als Teil der Landstreitkräfte zu demonstrieren. Die schnell verfügbare Kampftruppenbrigade des Heeres zeigt auch in diesem Jahr im Rahmen der Übung „Grand Eagle“ ihre Bereitschaft, Litauen gemeinsam mit den NATO-Partnern zu schützen. Wir zeigen, wie tonnenschwere Schützenpanzer in kürzester Zeit auf Eisenbahnwaggons verladen werden. Der Auftakt zur Großübung!
+
+#Litauen #Nato #Panzerbrigade
+
+Bei Interesse an der Verwendung unserer Videos wende dich bitte an: mediendatenbank@bundeswehr.org
+
+Quelle: Redaktion der Bundeswehr
+12/2026
+26RED0022914701
+
+Musik: Violence - Dam, Gilcher Speed Race Part I - Neumann</div></details><a href="https://www.youtube.com/watch?v=oEr0Bwqir7A" target="_blank" rel="noopener" class="link">Zum Beitrag ↗</a></div></div></div>
+<div class="footer">Generated by r4z0r · Zusammenfassungen: KI (Claude), können Fehler enthalten – im Zweifel Originalquelle lesen</div>
+</div>
 </body>
 </html>

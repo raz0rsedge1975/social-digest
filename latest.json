@@ -1,7 +1,31 @@
 {
-  "generated": "2026-12-03T04:32:56.700Z",
-  "timestamp": "3.12.2026, 05:32:56",
+  "generated": "2026-12-08T04:33:45.505Z",
+  "timestamp": "8.12.2026, 05:33:45",
   "items": [
+    {
+      "platform": "Bluesky",
+      "author": "@wiegold.de",
+      "handle": "wiegold.de",
+      "text": "Einst löste die Bundeswehr ihre Heeresflugabwehr auf, sie schien nicht mehr nötig. Davon profitierte die Ukraine, die die ausrangierten Gepard-Flugabwehrkanonenpanzer bekam... Jetzt wird die Truppengattung wieder neu aufgebaut.",
+      "url": "https://bsky.app/profile/wiegold.de/post/3n43xcrz2bk2k",
+      "engagement": 113,
+      "ts": "2026-12-07T18:23:11.604Z",
+      "followers": 16172,
+      "isBot": false,
+      "sentiment": "positiv"
+    },
+    {
+      "platform": "Bluesky",
+      "author": "@florianflade.bsky.social",
+      "handle": "florianflade.bsky.social",
+      "text": "Wen die Tatsache, dass Bundeswehr-Angehörige im #BND dienen - und dann auch in Auslandsoperationen, sogar in Konfliktregionen geschickt werden – überrascht, dem sei ein Blick in die Geschichtsbücher empfohlen, z.B.: Operation \"Sommerregen\" ojihad.wordpress.com/2021/09/06/s... #Bundeswehr",
+      "url": "https://bsky.app/profile/florianflade.bsky.social/post/3n442dl5qs22p",
+      "engagement": 16,
+      "ts": "2026-12-07T19:17:19.195Z",
+      "followers": 7785,
+      "isBot": false,
+      "sentiment": "kritisch"
+    },
     {
       "platform": "Bluesky",
       "author": "@isolderuhdorfer.bsky.social",
@@ -10,7 +34,7 @@
       "url": "https://bsky.app/profile/isolderuhdorfer.bsky.social/post/3n3lwzlnwzs2w",
       "engagement": 15,
       "ts": "2026-12-01T09:35:27.146Z",
-      "followers": 2328,
+      "followers": 2329,
       "isBot": false,
       "sentiment": "positiv"
     },
@@ -21,7 +45,7 @@
       "url": "https://digitalcourage.social/@BlumeEvolution/117710274786569008",
       "engagement": 14,
       "ts": "2026-12-01T09:10:53.000Z",
-      "followers": 4081,
+      "followers": 4086,
       "isBot": false,
       "sentiment": "kritisch"
     },
@@ -33,32 +57,53 @@
       "url": "https://bsky.app/profile/isolderuhdorfer.bsky.social/post/3n3lx6xajbk2w",
       "engagement": 7,
       "ts": "2026-12-01T09:38:27.063Z",
-      "followers": 2328,
-      "isBot": false,
-      "sentiment": "positiv"
-    },
-    {
-      "platform": "Bluesky",
-      "author": "@loyalmagazin.bsky.social",
-      "handle": "loyalmagazin.bsky.social",
-      "text": "2/5 \nWas bringt der #NeueWehrdienst? Die Zahl der #Soldaten und beorderten #Reservisten der #Bundeswehr steigt massiv an. Doch was hat das mit dem seit Januar geltenden Neuen Wehrdienst zu tun? Weitere Themen👉",
-      "url": "https://bsky.app/profile/loyalmagazin.bsky.social/post/3n3jeddlz722a",
-      "engagement": 7,
-      "ts": "2026-11-30T08:55:31.889Z",
-      "followers": 870,
+      "followers": 2329,
       "isBot": false,
       "sentiment": "negativ"
+    },
+    {
+      "platform": "Mastodon",
+      "author": "@tagesschau@ard.social",
+      "text": "\"Operationsplan Deutschland\": Wenn Panzer über die Autobahn rollen Eine Eskalation an der NATO-Ostflanke würde einen massiven Truppenaufmarsch durch Deutschland zur Folge haben. In Niedersachsen informiert die Bundeswehr, was das für die Zivilgesellschaft heißt. Von T. Hildebrandt. ➡️ https://www. tagesschau.de/inland/nato-trup pen-autobahnen-100.html?at_medium=mastodon&at_campaign=tagesschau.de #",
+      "url": "https://ard.social/@tagesschau/117738779641048354",
+      "engagement": 6,
+      "ts": "2026-12-06T10:00:03.000Z",
+      "followers": 95628,
+      "isBot": false,
+      "sentiment": "kritisch"
+    },
+    {
+      "platform": "Mastodon",
+      "author": "@heiseonline@social.heise.de",
+      "text": "Bundeswehr plant Milliarden-Programm für Weltraumwaffen Die Bundesregierung plant ein Gesamtprogramm über 6,7 Milliarden Euro, um erstmals Offensivfähigkeiten im Orbit aufzubauen. https://www. heise.de/news/Bundeswehr-plant -Milliarden-Programm-fuer-Weltraumwaffen-11548465.html?wt_mc=sm.red.ho.mastodon.mastodon.md_beitraege.md_beitraege&utm_source=mastodon # Bundeswehr # IT # Militär # Netzpolitik",
+      "url": "https://social.heise.de/@heiseonline/117723750947562476",
+      "engagement": 5,
+      "ts": "2026-12-03T18:18:03.000Z",
+      "followers": 87757,
+      "isBot": false,
+      "sentiment": "kritisch"
     },
     {
       "platform": "Mastodon",
       "author": "@ndaktuell@troet.cafe",
       "text": "Die # Bundeswehr fordert in # NRW 23 Liegenschaften zurück. Kommunen, die auf den Flächen Wohnungen geplant haben, werden nicht entschädigt. https://www. nd-aktuell.de/artikel/1204270. aufruestung-zeitenwende-konkret-kasernen-statt-wohnungen.html",
       "url": "https://troet.cafe/@ndaktuell/117715188304481351",
-      "engagement": 4,
+      "engagement": 5,
       "ts": "2026-12-02T06:00:27.000Z",
-      "followers": 10031,
+      "followers": 10053,
       "isBot": false,
       "sentiment": "kritisch"
+    },
+    {
+      "platform": "Mastodon",
+      "author": "@heiseonline@social.heise.de",
+      "text": "Noch im Dezember soll der Bundestag laut Medienberichten über ein 6,7-Milliarden-Programm für militärische Fähigkeiten im All abstimmen. 🗳️ Zum Artikel: https:// heise.de/-11548465?wt_mc=sm.re d.ho.mastodon.mastodon.md_beitraege.md_beitraege&utm_source=mastodon # bundeswehr # weltraum # satelliten # pistorius # dlr",
+      "url": "https://social.heise.de/@heiseonline/117727893005567064",
+      "engagement": 4,
+      "ts": "2026-12-04T11:51:26.000Z",
+      "followers": 87757,
+      "isBot": false,
+      "sentiment": "positiv"
     },
     {
       "platform": "Mastodon",
@@ -67,43 +112,21 @@
       "url": "https://ard.social/@tagesschau/117709764219878292",
       "engagement": 3,
       "ts": "2026-12-01T07:01:02.000Z",
-      "followers": 95606,
-      "isBot": false,
-      "sentiment": "positiv"
-    },
-    {
-      "platform": "Mastodon",
-      "author": "@heiseonline@social.heise.de",
-      "text": "Drohnenregiment: Bundeswehr setzt auf ukrainische Kampferfahrung und US-Tech Laut internen Regierungsdokumenten will Deutschland rasch eine neue Teilstreitkraft für Drohnen aufbauen – inklusive Marschflugkörpern mit hoher Reichweite. https://www. heise.de/news/Drohnenregiment- Bundeswehr-setzt-auf-ukrainische-Kampferfahrung-und-US-Tech-11541810.html?wt_mc=sm.red.ho.mastodon.mastodon.md_beitraege.m",
-      "url": "https://social.heise.de/@heiseonline/117699697913558118",
-      "engagement": 3,
-      "ts": "2026-11-29T12:21:03.000Z",
-      "followers": 87636,
+      "followers": 95628,
       "isBot": false,
       "sentiment": "kritisch"
     },
     {
       "platform": "Bluesky",
-      "author": "@denkraumverzerrung.de",
-      "handle": "denkraumverzerrung.de",
-      "text": "Hier macht auch die Bundeswehr auch ganz ordentlich Bum, und Unterlüß natürlich. Mit Bergen und Munster ist die Südheide ganz umzingelt :⁠-⁠)",
-      "url": "https://bsky.app/profile/denkraumverzerrung.de/post/3n3pkbyt5dk2h",
-      "engagement": 2,
-      "ts": "2026-12-02T19:58:09.694Z",
-      "followers": 3749,
-      "isBot": false,
-      "sentiment": "neutral"
-    },
-    {
-      "platform": "Mastodon",
-      "author": "@tagesschau@ard.social",
-      "text": "Warum die Bundeswehr im Senegal trainiert Es ist die bislang größte Bundeswehr-Übung in Afrika: Im Senegal trainieren rund 1.000 Soldaten mit den dortigen Streitkräften die Evakuierung aus einem fiktiven Krisenstaat. Warum dort? Von Kai Küstner. ➡️ https://www. tagesschau.de/ausland/afrika/s enegal-uebung-bundeswehr-100.html?at_medium=mastodon&at_campaign=tagesschau.de # Senegal # Bundeswehr",
-      "url": "https://ard.social/@tagesschau/117684043974185995",
+      "author": "@ahaachja.bsky.social",
+      "handle": "ahaachja.bsky.social",
+      "text": "Ja! Stimmt.\nMit 16 haben wir in den Städten nächtelang beim Schachspielen und Blödsinn machen darüber diskutiert, \nwie wir mit #Wehrpflicht, #Bundeswehr, #Krieg etc. umgehen.\nWir haben für uns einen Weg des effektivsten Widerstandes, wenn nötig, gefunden. Wir machen so etwas nie mit!",
+      "url": "https://bsky.app/profile/ahaachja.bsky.social/post/3n442xop25c2k",
       "engagement": 1,
-      "ts": "2026-11-26T18:00:03.000Z",
-      "followers": 95606,
+      "ts": "2026-12-07T19:28:34.000Z",
+      "followers": 16342,
       "isBot": false,
-      "sentiment": "neutral"
+      "sentiment": "positiv"
     },
     {
       "platform": "Mastodon",
@@ -112,9 +135,9 @@
       "url": "https://digitalcourage.social/@BlumeEvolution/117709609031517937",
       "engagement": 0,
       "ts": "2026-12-01T06:21:34.000Z",
-      "followers": 4081,
+      "followers": 4086,
       "isBot": false,
-      "sentiment": "neutral"
+      "sentiment": "negativ"
     },
     {
       "platform": "YouTube (Bundeswehr)",
@@ -124,37 +147,77 @@
       "engagement": 0,
       "ts": "2026-12-02T13:54:34+00:00",
       "alwaysKeep": true,
-      "sentiment": "neutral"
+      "sentiment": "kritisch"
     },
     {
-      "platform": "YouTube (Bundeswehr)",
-      "author": "Bundeswehr",
-      "text": "#shorts: Präzisionsarbeit für die neuen Einsatzfahrzeuge der #Marine | Bundeswehr",
-      "url": "https://www.youtube.com/shorts/lDe1KVfGIXU",
+      "platform": "Augen geradeaus!",
+      "author": "Augen geradeaus!",
+      "text": "Die Heeresflugabwehr ist zurück (und braucht noch was Zeit)",
+      "url": "https://augengeradeaus.net/2026/12/die-heeresflugabwehr-ist-zurueck-und-braucht-noch-was-zeit/",
       "engagement": 0,
-      "ts": "2026-11-30T14:18:35+00:00",
+      "ts": "Mon, 07 Dec 2026 18:07:18 +0000",
       "alwaysKeep": true,
-      "sentiment": "neutral"
+      "sentiment": "kritisch"
     },
     {
-      "platform": "YouTube (Bundeswehr)",
-      "author": "Bundeswehr",
-      "text": "Präzisionsarbeit für die neuen Einsatzfahrzeuge der Marine | Bundeswehr",
-      "url": "https://www.youtube.com/watch?v=vI4mEcbj2e0",
+      "platform": "Augen geradeaus!",
+      "author": "Augen geradeaus!",
+      "text": "Ein Minister, alle Inspekteure: Planung für künftige Bundeswehr wird vorgestellt",
+      "url": "https://augengeradeaus.net/2026/12/ein-minister-alle-inspekteure-planung-fuer-kuenftige-bundeswehr-wird-vorgestellt/",
       "engagement": 0,
-      "ts": "2026-11-30T13:37:47+00:00",
+      "ts": "Mon, 07 Dec 2026 16:35:40 +0000",
       "alwaysKeep": true,
-      "sentiment": "neutral"
+      "sentiment": "positiv"
     },
     {
-      "platform": "YouTube (Bundeswehr)",
-      "author": "Bundeswehr",
-      "text": "Neue Einsatzfahrzeuge: Was die Marine jetzt nutzt | Bundeswehr",
-      "url": "https://www.youtube.com/watch?v=ACoDQKR8LIc",
+      "platform": "Augen geradeaus!",
+      "author": "Augen geradeaus!",
+      "text": "Umsätze der Rüstungsfirmen weltweit auf neuem Rekordhoch – KI-Unternehmen holen auf",
+      "url": "https://augengeradeaus.net/2026/12/umsaetze-der-ruestungsfirmen-weltweit-auf-neuem-rekordhoch-ki-unternehmen-holen-auf/",
       "engagement": 0,
-      "ts": "2026-11-26T15:14:32+00:00",
+      "ts": "Sun, 06 Dec 2026 23:01:04 +0000",
       "alwaysKeep": true,
-      "sentiment": "neutral"
+      "sentiment": "kritisch"
+    },
+    {
+      "platform": "Augen geradeaus!",
+      "author": "Augen geradeaus!",
+      "text": "Neuer deutscher Verteidigungsattache in Kiew zum Tag der ukrainischen Streitkräfte",
+      "url": "https://augengeradeaus.net/2026/12/neuer-deutscher-verteidigungsattache-in-kiew-zum-tag-der-ukrainischen-streitkraefte/",
+      "engagement": 0,
+      "ts": "Sun, 06 Dec 2026 12:22:39 +0000",
+      "alwaysKeep": true,
+      "sentiment": "positiv"
+    },
+    {
+      "platform": "Augen geradeaus!",
+      "author": "Augen geradeaus!",
+      "text": "Merkposten: Russische PsyOps legen Europäern Lust auf russisches Gebiet nahe",
+      "url": "https://augengeradeaus.net/2026/12/merkposten-russische-psyops-legen-europaeern-lust-auf-russisches-gebiet-nahe/",
+      "engagement": 0,
+      "ts": "Sat, 05 Dec 2026 17:04:41 +0000",
+      "alwaysKeep": true,
+      "sentiment": "kritisch"
+    },
+    {
+      "platform": "Augen geradeaus!",
+      "author": "Augen geradeaus!",
+      "text": "Lesestoff: Neue Taktik für Drohnen und Panzer in der Ukraine (u.a. finanziert von Deutschland)",
+      "url": "https://augengeradeaus.net/2026/12/lesestoff-neue-taktik-fuer-drohnen-und-panzer-in-der-ukraine-u-a-finanziert-von-deutschland/",
+      "engagement": 0,
+      "ts": "Thu, 03 Dec 2026 15:43:50 +0000",
+      "alwaysKeep": true,
+      "sentiment": "kritisch"
+    },
+    {
+      "platform": "Augen geradeaus!",
+      "author": "Augen geradeaus!",
+      "text": "Pistorius‘ Botschaft an Putin – auf Russisch: „Das ist nicht akzeptabel“ (Update: Deutschand liefert weitere Iris-T-Abfangraketen)",
+      "url": "https://augengeradeaus.net/2026/12/pistorius-botschaft-an-putin-auf-russisch-das-ist-nicht-akzeptabel/",
+      "engagement": 0,
+      "ts": "Thu, 03 Dec 2026 11:57:45 +0000",
+      "alwaysKeep": true,
+      "sentiment": "negativ"
     },
     {
       "platform": "Augen geradeaus!",
@@ -164,7 +227,7 @@
       "engagement": 0,
       "ts": "Wed, 02 Dec 2026 18:14:04 +0000",
       "alwaysKeep": true,
-      "sentiment": "neutral"
+      "sentiment": "kritisch"
     },
     {
       "platform": "Augen geradeaus!",
@@ -174,95 +237,85 @@
       "engagement": 0,
       "ts": "Tue, 01 Dec 2026 19:51:26 +0000",
       "alwaysKeep": true,
-      "sentiment": "neutral"
+      "sentiment": "kritisch"
     },
     {
-      "platform": "Augen geradeaus!",
-      "author": "Augen geradeaus!",
-      "text": "Fürs Archiv: Heico Hübner wird neuer Heeresinspekteur",
-      "url": "https://augengeradeaus.net/2026/11/fuers-archiv-heico-huebner-wird-neuer-heeresinspekteur/",
+      "platform": "Bundeswehr Journal",
+      "author": "Bundeswehr Journal",
+      "text": "GdP-Vorsitzender Kopelke zur Schieflage bei der Polizei",
+      "url": "https://www.bundeswehr-journal.de/2026/gdp-vorsitzender-kopelke-zur-schieflage-bei-der-polizei/",
       "engagement": 0,
-      "ts": "Fri, 27 Nov 2026 12:38:34 +0000",
+      "ts": "Thu, 03 Dec 2026 21:42:26 +0000",
       "alwaysKeep": true,
-      "sentiment": "neutral"
+      "sentiment": "kritisch"
     },
     {
-      "platform": "Augen geradeaus!",
-      "author": "Augen geradeaus!",
-      "text": "Hörtipp: Bevölkerungsschutz – was klappt, was fehlt, was müsste kommen",
-      "url": "https://augengeradeaus.net/2026/11/hoertipp-bevoelkerungsschutz-was-klappt-was-fehlt-was-muesste-kommen/",
+      "platform": "ESUT Europ. Sicherheit",
+      "author": "ESUT Europ. Sicherheit",
+      "text": "Russlands Libyen-Route unter Druck",
+      "url": "https://esut.de/2026/12/fachbeitraege/see-fachbeitraege/77325/russlands-libyen-route/",
       "engagement": 0,
-      "ts": "Thu, 26 Nov 2026 19:53:57 +0000",
+      "ts": "Mon, 07 Dec 2026 22:00:53 +0000",
+      "alwaysKeep": true,
+      "sentiment": "kritisch"
+    },
+    {
+      "platform": "ESUT Europ. Sicherheit",
+      "author": "ESUT Europ. Sicherheit",
+      "text": "Zetros Sattelzugmaschinen für das polnische Schwertransportsystem TRASZKA",
+      "url": "https://esut.de/2026/12/meldungen/land/77318/zetros-traszka/",
+      "engagement": 0,
+      "ts": "Mon, 07 Dec 2026 14:24:44 +0000",
       "alwaysKeep": true,
       "sentiment": "neutral"
     },
     {
       "platform": "ESUT Europ. Sicherheit",
       "author": "ESUT Europ. Sicherheit",
-      "text": "Generalinspekteur in spe Freuding: Karriere in Lichtgeschwindigkeit",
-      "url": "https://esut.de/2026/12/allgemein/77017/generalinspekteur-freuding/",
+      "text": "Cyber Innovation Hub der Bundeswehr: „Kampfgeist trifft auf Start-up-Spirit“",
+      "url": "https://esut.de/2026/12/fachbeitraege/76995/weizenegger-cyber-innovation-hub/",
       "engagement": 0,
-      "ts": "Wed, 02 Dec 2026 14:00:57 +0000",
+      "ts": "Mon, 07 Dec 2026 13:15:19 +0000",
       "alwaysKeep": true,
       "sentiment": "neutral"
     },
     {
       "platform": "ESUT Europ. Sicherheit",
       "author": "ESUT Europ. Sicherheit",
-      "text": "Safran feiert Spatenstich für neuen Standort in Ludwigsburg",
-      "url": "https://esut.de/2026/12/meldungen/77206/safran-feiert-spatenstich-fuer-neuen-standort-in-ludwigsburg/",
+      "text": "NSPA-Rahmenvertrag für das Aufklärungssystem Twister",
+      "url": "https://esut.de/2026/12/meldungen/ruestung2/77314/twister/",
       "engagement": 0,
-      "ts": "Wed, 02 Dec 2026 09:25:09 +0000",
+      "ts": "Mon, 07 Dec 2026 12:44:04 +0000",
       "alwaysKeep": true,
       "sentiment": "neutral"
     },
     {
       "platform": "ESUT Europ. Sicherheit",
       "author": "ESUT Europ. Sicherheit",
-      "text": "Elbit stellt überlappende Drohnenabwehr vor",
-      "url": "https://esut.de/2026/12/meldungen/77203/elbit-ueberlappende-drohnenabwehr/",
+      "text": "Rheinmetall liefert geschützte, hochmobile Sanitätseinrichtungen „NATO Role 2B“",
+      "url": "https://esut.de/2026/12/meldungen/featured/77299/rheinmetall-sanitaet/",
       "engagement": 0,
-      "ts": "Wed, 02 Dec 2026 09:08:21 +0000",
+      "ts": "Mon, 07 Dec 2026 11:42:56 +0000",
       "alwaysKeep": true,
       "sentiment": "neutral"
     },
     {
       "platform": "ESUT Europ. Sicherheit",
       "author": "ESUT Europ. Sicherheit",
-      "text": "Griechenland erhält israelische Rampage- und Spice-Waffen",
-      "url": "https://esut.de/2026/12/meldungen/luft/77198/rampage-spice/",
+      "text": "Endspurt für Beschaffungen 2026 eingeläutet",
+      "url": "https://esut.de/2026/12/meldungen/77295/endspurt-fuer-beschaffungen-2026/",
       "engagement": 0,
-      "ts": "Tue, 01 Dec 2026 16:59:07 +0000",
-      "alwaysKeep": true,
-      "sentiment": "neutral"
-    },
-    {
-      "platform": "ESUT Europ. Sicherheit",
-      "author": "ESUT Europ. Sicherheit",
-      "text": "Sexualisiertes Fehlverhalten in der Bundeswehr: Respekt beginnt bei uns selbst",
-      "url": "https://esut.de/2026/12/fachbeitraege/76969/sexualisiert-gewalt-bundeswehr/",
-      "engagement": 0,
-      "ts": "Tue, 01 Dec 2026 14:00:44 +0000",
-      "alwaysKeep": true,
-      "sentiment": "neutral"
-    },
-    {
-      "platform": "ESUT Europ. Sicherheit",
-      "author": "ESUT Europ. Sicherheit",
-      "text": "Fraunhofer FKIE: Neue Technologien – Zelluläre Landwirtschaft",
-      "url": "https://esut.de/2026/12/fachbeitraege/76268/fkie-zellulaere-landwirtschaft/",
-      "engagement": 0,
-      "ts": "Tue, 01 Dec 2026 10:57:25 +0000",
+      "ts": "Mon, 07 Dec 2026 10:05:41 +0000",
       "alwaysKeep": true,
       "sentiment": "neutral"
     }
   ],
   "analysis": {
-    "summary": "Der Diskurs dominiert heute die Bundeswehr-Debatten, insbesondere im Hinblick auf Wehrdienst und -ausbildung, sowie die Beschaffungsverzögerungen und die Auswirkungen der Ukraine-Krise auf die Bundeswehr.",
+    "summary": "Die Bundeswehr plant ein Milliarden-Programm für Weltraumwaffen und plant die Rückgabe von 23 Liegenschaften an Kommunen in NRW. Die Heeresflugabwehr ist wieder aktiv, und es gibt Diskussionen über den Wehrdienst und die Fragebögen.",
     "themes": [
       "Pistorius' Wehrdienst-Modell",
-      "Beschaffungsverzögerung",
-      "Ukraine-Krise und ihre Auswirkungen auf die Bundeswehr"
+      "Beschaffungs-Verzögerung für Rüstungsgüter",
+      "Rückgabe von Liegenschaften an Kommunen in NRW"
     ]
   }
 }

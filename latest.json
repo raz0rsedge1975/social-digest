@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T20:10:27.656266+00:00",
-  "timestamp": "08.12.2026, 21:10:27",
+  "generated": "2026-12-08T20:20:47.867684+00:00",
+  "timestamp": "08.12.2026, 21:20:47",
   "items": [
     {
       "platform": "Bluesky",
@@ -16,11 +16,31 @@
       "link_url": "https://www.hartpunkt.de/flarakpanzer-iris-t-sls-details-zur-zweitbewaffnung-und-zum-nachladekonzept/",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Die Heeresflugabwehr wird neu aufgestellt; in Lüneburg wurde erstmals ein Modell des FlaRakPanzers IRIS-T SLS gezeigt. Der Beitrag nennt Details zu Lieferzeit, Zweitbewaffnung und Nachladekonzept.",
+      "sentiment": "neutral",
       "also": [],
       "id": "82e4aa1d06"
+    },
+    {
+      "platform": "Bluesky",
+      "author": "@seberb.bsky.social",
+      "title": "",
+      "text": "Und das sind die Entscheidungen des Verwaltungsgerichts Magdeburg zu Felix Willer (Beschäftigung und Bundeswehr): 5 A 118/20 MD & 5 A 143/20 MD",
+      "url": "https://bsky.app/profile/seberb.bsky.social/post/3n46ic2zqas2i",
+      "ts": "2026-12-08T18:32:19.107000+00:00",
+      "engagement": 15,
+      "followers": 5526,
+      "is_bot": false,
+      "always_keep": false,
+      "link_url": "",
+      "image": null,
+      "paywall": null,
+      "relevant": true,
+      "summary": "Verlinkt werden Entscheidungen des Verwaltungsgerichts Magdeburg (Az. 5 A 118/20 MD und 5 A 143/20 MD) im Fall Felix Willer, der Beschäftigung und Bundeswehr betrifft. Der Beitrag enthält nur den Hinweis und keine weiteren Details.",
+      "sentiment": "neutral",
+      "also": [],
+      "id": "197ac568c8"
     },
     {
       "platform": "Bluesky",
@@ -29,16 +49,16 @@
       "text": "Auch die Bundeswehr zog damals Konsequenzen und beschloss, den Hauptmann der Reserve nicht mehr zu Übungen heranzuziehen, da sonst das Ansehen der Bundeswehr „ernstlich“ gefährdet würde. Willer hatte nach seiner Tätigkeit als Soldat auf Zeit an 15 Reserveübungen (344 Tage) teilgenommen.",
       "url": "https://bsky.app/profile/seberb.bsky.social/post/3n46ibzmhz22i",
       "ts": "2026-12-08T18:32:19.104000+00:00",
-      "engagement": 14,
+      "engagement": 15,
       "followers": 5526,
       "is_bot": false,
       "always_keep": false,
       "link_url": "",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Die Bundeswehr zog Konsequenzen und zog Hauptmann der Reserve Felix Willer nicht mehr zu Übungen heran, da das Ansehen der Bundeswehr sonst ernstlich gefährdet würde. Willer hatte nach seiner Zeit als Soldat auf Zeit an 15 Reserveübungen (344 Tage) teilgenommen.",
+      "sentiment": "neutral",
       "also": [],
       "id": "84ea3b9afd"
     },
@@ -56,31 +76,11 @@
       "link_url": "https://www.hartpunkt.de/cavs-deutschland-beschafft-248-weitere-patria-radpanzer/",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Die Bundeswehr beschafft 248 weitere CAVS-6×6-Radpanzer des finnischen Herstellers Patria, nachdem eine Option aus dem im Dezember 2025 geschlossenen Rahmenvertrag ausgelöst wurde.",
+      "sentiment": "neutral",
       "also": [],
       "id": "8ac0b610e6"
-    },
-    {
-      "platform": "Bluesky",
-      "author": "@seberb.bsky.social",
-      "title": "",
-      "text": "Und das sind die Entscheidungen des Verwaltungsgerichts Magdeburg zu Felix Willer (Beschäftigung und Bundeswehr): 5 A 118/20 MD & 5 A 143/20 MD",
-      "url": "https://bsky.app/profile/seberb.bsky.social/post/3n46ic2zqas2i",
-      "ts": "2026-12-08T18:32:19.107000+00:00",
-      "engagement": 13,
-      "followers": 5526,
-      "is_bot": false,
-      "always_keep": false,
-      "link_url": "",
-      "image": null,
-      "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
-      "also": [],
-      "id": "197ac568c8"
     },
     {
       "platform": "Mastodon",
@@ -96,9 +96,9 @@
       "link_url": "https://www.tagesschau.de/inland/nato-truppen-autobahnen-100.html",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Die Bundeswehr informiert in Niedersachsen über den „Operationsplan Deutschland“ und was ein massiver Truppenaufmarsch durch Deutschland im Falle einer Eskalation an der NATO-Ostflanke für die Zivilgesellschaft bedeuten würde. Der Beitrag ist ein Bericht ohne erkennbare Wertung.",
+      "sentiment": "neutral",
       "also": [],
       "id": "e98b5d5c4f"
     },
@@ -116,9 +116,9 @@
       "link_url": "https://united24media.com/world/germany-to-help-ukraine-identify-targets-inside-russia-and-send-intelligence-specialists-to-ukraine-25001",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Die Bundeswehr hat im Oktober im Rahmen multinationaler Übungen zur Drohnenkriegsführung das ukrainische Gefechtsführungssystem „DELTA“ erprobt; geplant ist, dessen Integration in die Bundeswehr zu prüfen. Der Beitrag verweist zudem auf einen Bericht, wonach der BND ab 2027 Ukraine Koordinaten russischer Ziele übermitteln darf, mit Kontrolle durch den Unabhängigen Kontrollrat.",
+      "sentiment": "neutral",
       "also": [],
       "id": "0265752ac9"
     },
@@ -136,9 +136,9 @@
       "link_url": "https://www.heise.de/news/Bundeswehr-plant-Milliarden-Programm-fuer-Weltraumwaffen-11548465.html",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Die Bundesregierung plant ein Gesamtprogramm über 6,7 Milliarden Euro, um erstmals Offensivfähigkeiten im Orbit aufzubauen. Der Beitrag informiert über das Vorhaben ohne Wertung.",
+      "sentiment": "neutral",
       "also": [],
       "id": "c713e0d1fb"
     },
@@ -156,9 +156,9 @@
       "link_url": "https://www.nd-aktuell.de/artikel/1204270.aufruestung-zeitenwende-konkret-kasernen-statt-wohnungen.html",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Die Bundeswehr fordert in NRW 23 Liegenschaften zurück; Kommunen, die dort Wohnungen geplant hatten, werden nicht entschädigt. Der Beitrag berichtet über die Rückforderung im Rahmen der „Zeitenwende konkret“.",
+      "sentiment": "neutral",
       "also": [],
       "id": "d810f90ad7"
     },
@@ -176,9 +176,9 @@
       "link_url": "",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Es wird erwartet, dass sich Angehörige der Bundeswehr, vorwiegend des Cyber- und Informationsraums (CIR), an einer Initiative beteiligen. Sie würden vorübergehend zum BND versetzt, um an nachrichtendienstlichen Operationen in der Ukraine teilzunehmen.",
+      "sentiment": "neutral",
       "also": [],
       "id": "ff817509ef"
     },
@@ -196,9 +196,9 @@
       "link_url": "",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Der Bundestag soll laut Medienberichten noch im Dezember über das 6,7-Milliarden-Programm für militärische Fähigkeiten im All abstimmen. Der Beitrag verweist auf den Heise-Artikel.",
+      "sentiment": "neutral",
       "also": [],
       "id": "97a944a0cc"
     },
@@ -216,9 +216,9 @@
       "link_url": "",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Deutschland verfolgt laut Beitrag einen vorsichtigeren Ansatz als andere Länder: Weder Bundeswehr noch BND haben ukrainische Einheiten direkt bei Kampfeinsätzen unterstützt. Der Einsatz deutschen Militärpersonals in solcher Funktion würde die Zustimmung des Parlaments erfordern.",
+      "sentiment": "neutral",
       "also": [],
       "id": "d263f46f63"
     },
@@ -236,9 +236,9 @@
       "link_url": "",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Generalmajor Jochen Deuer, Kommandeur des Logistikkommandos der Bundeswehr, führte mit einer Delegation Fachgespräche in Israel. Themen waren Transportdrohnen für logistische Aufgaben, innovative Fahrzeugtechnik sowie künftige Kooperationen bei Ausbildung, Lehrgängen und Übungen.",
+      "sentiment": "neutral",
       "also": [],
       "id": "f4236f252b"
     },
@@ -256,51 +256,11 @@
       "link_url": "https://www.youtube.com/watch?v=OLOhCAm0UHo&list=RDOLOhCAm0UHo&start_radio=1",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Ein Nutzer teilt ein Video-Compilation des Bundeswehr-Kanals und lobt die deutschen Hubschrauber-Staffeln als die besten der Welt, laut Kommentaren bei internationalen Flugshows. Die Aussage ist klar zustimmend gegenüber der Luftwaffe.",
+      "sentiment": "positiv",
       "also": [],
       "id": "330b8cbc29"
-    },
-    {
-      "platform": "Mastodon",
-      "author": "@heiseonline@social.heise.de",
-      "title": "",
-      "text": "Neue Befugnisse: BND rüstet für Cyberoperationen in der Ukraine\n\nBald darf der BND selbst operativ tätig werden. Dafür plant der Auslandsgeheimdienst laut einem Bericht Einsätze mit ukrainischen Cyber- und Drohneneinheiten.\n\nhttps://www.heise.de/news/Neue-Befugnisse-BND-ruestet-fuer-Cyberoperationen-in-der-Ukraine-11552728.html\n\n#BND #Bundeswehr #Drohnen #Netzpolitik #Russland #UkraineKrieg #news\n\n[Link: Neue Befugnisse: BND rüstet für Cyberoperationen in der Ukraine – Bald darf der BND selbst operativ tätig werden. Dafür plant der Auslandsgeheimdienst laut einem Bericht Einsätze mit ukrainischen Cyber- und Drohneneinheiten.]",
-      "url": "https://social.heise.de/@heiseonline/117750025654992734",
-      "ts": "2026-12-08T09:40:03+00:00",
-      "engagement": 1,
-      "followers": 87757,
-      "is_bot": false,
-      "always_keep": false,
-      "link_url": "https://www.heise.de/news/Neue-Befugnisse-BND-ruestet-fuer-Cyberoperationen-in-der-Ukraine-11552728.html",
-      "image": null,
-      "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
-      "also": [],
-      "id": "0bbbd4b4ab"
-    },
-    {
-      "platform": "Augen geradeaus!",
-      "author": "T.Wiegold",
-      "title": "Kriegsministerium bremst den Weihnachtsmann. Weil, die Kanadier.",
-      "text": "Seit dem Start des (unabhängigen) Augen geradeaus! im Jahr 2010 ist es eine Weihnachtstradition auch hier: Das North American Aerospace Defense Command (NORAD), eine gemeinsame Luftverteidigungseinrichtung der USA und Kanadas, startet jedes Jahr seine Mission, den Flug des Weihnachtsmannes am Weihnachtsabend abzusichern. Über Jahrzehnte wurde das vom Militär beider Länder groß inszeniert. In diesem Jahr findet fast gar nichts statt. Vermutlich, weil US-Kriegsminister Pete Hegseth den Kontakt mit dem ungeliebten Nachbarn Kanada einschränken will. Der Reihe nach. NORAD tracks Santa,",
-      "url": "https://augengeradeaus.net/2026/12/kriegsministerium-bremst-den-weihnachtsmann-weil-die-kanadier/",
-      "ts": "2026-12-08T13:40:31+00:00",
-      "engagement": 0,
-      "followers": null,
-      "is_bot": false,
-      "always_keep": true,
-      "link_url": "",
-      "image": null,
-      "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
-      "also": [],
-      "id": "e8c704de80"
     },
     {
       "platform": "ESUT Europ. Sicherheit",
@@ -316,9 +276,9 @@
       "link_url": "",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Die fünfte P-8A Poseidon ist in Nordholz beim Marinefliegergeschwader 3 gelandet, womit das erste Los komplett ist. Der Beitrag berichtet sachlich über die Lieferung.",
+      "sentiment": "neutral",
       "also": [],
       "id": "005e54ab0c"
     },
@@ -336,31 +296,11 @@
       "link_url": "",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Die JK Defence & Security Products GmbH aus Kempen hat einen Vertrag mit dem Bundesamt über Troposcatter-Systeme für TaWAN abgeschlossen. Der Beitrag meldet die Bestellung.",
+      "sentiment": "neutral",
       "also": [],
       "id": "7c2bcf371c"
-    },
-    {
-      "platform": "ESUT Europ. Sicherheit",
-      "author": "Thomas Liebe",
-      "title": "Russlands Libyen-Route unter Druck",
-      "text": "Ein Konvoi in Bengasi festgesetzt, das Begleitschiff versenkt, ein zweiter Verband auf dem Rückweg in die Ostsee: Der ukrainische Drohnenschlag … https://esut.de/2026/12/fachbeitraege/see-fachbeitraege/77325/russlands-libyen-route/",
-      "url": "https://esut.de/2026/12/fachbeitraege/see-fachbeitraege/77325/russlands-libyen-route/",
-      "ts": "2026-12-07T22:00:53+00:00",
-      "engagement": 0,
-      "followers": null,
-      "is_bot": false,
-      "always_keep": true,
-      "link_url": "",
-      "image": null,
-      "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
-      "also": [],
-      "id": "1e7950e253"
     },
     {
       "platform": "Augen geradeaus!",
@@ -376,9 +316,9 @@
       "link_url": "",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Das Heer beginnt, die 2012 aufgelöste Heeresflugabwehr wieder aufzubauen; Pistorius, Breuer und Freuding stellten die Truppengattung in Lüneburg neu auf. Bis zur vollen Einsatzbereitschaft dürften laut Beitrag noch Jahre vergehen.",
+      "sentiment": "neutral",
       "also": [],
       "id": "bdf21e8477"
     },
@@ -396,31 +336,11 @@
       "link_url": "",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Für den kommenden Mittwoch ist eine Pressekonferenz angekündigt, auf der Pistorius, Breuer und die Inspekteure die Maßnahmen zur Umsetzung des Fähigkeitsprofils der Bundeswehr vorstellen wollen, auch zur künftigen Stationierung. Der Beitrag kündigt die Veranstaltung nur an.",
+      "sentiment": "neutral",
       "also": [],
       "id": "3f19598dd5"
-    },
-    {
-      "platform": "ESUT Europ. Sicherheit",
-      "author": "Thomas Liebe",
-      "title": "Zetros Sattelzugmaschinen für das polnische Schwertransportsystem TRASZKA",
-      "text": "Die polnischen Streitkräfte erhalten geländegängige Mercedes-Benz Zetros-Sattelzugmaschinen von Daimler Truck. Die Fahrzeuge bilden zusammen mit Tiefladern des polnischen Herstellers Dobrowolski … https://esut.de/2026/12/meldungen/land/77318/zetros-traszka/",
-      "url": "https://esut.de/2026/12/meldungen/land/77318/zetros-traszka/",
-      "ts": "2026-12-07T14:24:44+00:00",
-      "engagement": 0,
-      "followers": null,
-      "is_bot": false,
-      "always_keep": true,
-      "link_url": "",
-      "image": null,
-      "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
-      "also": [],
-      "id": "7d6d8bf8de"
     },
     {
       "platform": "ESUT Europ. Sicherheit",
@@ -436,9 +356,9 @@
       "link_url": "",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Sven Weizenegger vom Cyber Innovation Hub der Bundeswehr spricht im Interview über die tägliche Arbeit des Hubs. Der Beitrag ist ein Fachgespräch.",
+      "sentiment": "neutral",
       "also": [],
       "id": "28bd9b571f"
     },
@@ -456,9 +376,9 @@
       "link_url": "",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Quantum Systems hat von der NATO-Agentur NSPA einen Rahmenvertrag für das Aufklärungssystem Twister im Rahmen des Programms AGS erhalten. Der Beitrag meldet den Vertrag.",
+      "sentiment": "neutral",
       "also": [],
       "id": "3d4d74fa2e"
     },
@@ -476,9 +396,9 @@
       "link_url": "",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Laut SIPRI stiegen die Umsätze der größten Rüstungsunternehmen weltweit im vergangenen Jahr um 7,7 Prozent auf 766 Milliarden US-Dollar, ein Rekordwert. Der Beitrag berichtet über die Statistik und nennt KI-Unternehmen als wachsenden Treiber.",
+      "sentiment": "neutral",
       "also": [],
       "id": "bd61b5e6b0"
     },
@@ -496,9 +416,9 @@
       "link_url": "",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Der neue deutsche Verteidigungsattaché in Kiew, Brigadegeneral Ulrich Meyfeld, hat zum Tag der ukrainischen Streitkräfte ein Video auf Instagram und BlueSky veröffentlicht. Er ist der erste Attaché in Kiew im Rang eines Brigadegenerals und hat sein Amt im Oktober angetreten.",
+      "sentiment": "neutral",
       "also": [],
       "id": "fe12c2a9f6"
     },
@@ -516,31 +436,11 @@
       "link_url": "",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Laut Beitrag behaupten Moskauer Quellen unter Berufung auf ein angebliches Gespräch zwischen dem französischen Präsidenten und dem britischen Premierminister, Europa bereite einen Krieg gegen Russland vor; Kreml-Sprecher Peskow wird dazu zitiert. Der Autor warnt vor einer solchen Behauptung als russischer Desinformation.",
+      "sentiment": "kritisch",
       "also": [],
       "id": "ab6ea734c0"
-    },
-    {
-      "platform": "Bundeswehr Journal",
-      "author": "rpm",
-      "title": "GdP-Vorsitzender Kopelke zur Schieflage bei der Polizei",
-      "text": "Berlin. Jochen Kopelke, seit September 2022 Bundesvorsitzender der Gewerkschaft der Polizei (GdP), warnt in einem Gespräch mit dem Ereignis- und Dokumentationskanal phoenix vor einem zunehmenden Ungleichgewicht bei der Polizei. Im Sendeformat phoenix vor Ort stellte Kopelke die These auf: „Je reicher das Bundesland, desto besser die Sicherheit.“ Angesichts der zunehmenden Aufgaben der Polizei fordert der GdP-Chef, endlich auch über die Entlastung der Kräfte und eine längst überfällige Verteilung der Ressourcen zu diskutieren. „Wenn in Frankfurt die Innenstadt brennt, aber wir am selben Tag Fußballspiele beschützen Anzeige Der WiSENT 2 ist die weltweit modernste multifunktionale Fahrzeugplattform auf Fahrgestell-Basis Kampfpanzer Leopard 2. Mit dem WiSENT 2 bietet die FFG ein Unterstützungsfahrzeug, das speziell für aktuelle Anforderungen und Einsatzszenarien entwickelt wurde. Weitere Informationen: https://www.ffg-flensburg.de/de/produkte/ffg-entwicklungen/wisent-2/. müssen, fehlen in der Republik Polizisten“, sagte Kopelke im phoenix-Interview. Hier würden „Millionen Arbeitsstunden in ein Alltagssportevent“ investiert, so seine Kritik. Auch der Themenkomplex „Migration und Abschiebung“ seien Aufgabe der Länder, der Ausländerbehörden und des Bundesamtes für Migration. „Dass da auf die Polizei zurückgegriffen wird, während wir religiöse Einzeltäter oder Terrorgruppen bekämpfen sollen, passt nicht zusammen“, meinte der Gewerkschafter. Sorgenvoller Blick auf die denkbare politis",
-      "url": "https://www.bundeswehr-journal.de/2026/gdp-vorsitzender-kopelke-zur-schieflage-bei-der-polizei/",
-      "ts": "2026-12-03T21:42:26+00:00",
-      "engagement": 0,
-      "followers": null,
-      "is_bot": false,
-      "always_keep": true,
-      "link_url": "",
-      "image": null,
-      "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
-      "also": [],
-      "id": "83c2ce2252"
     },
     {
       "platform": "Augen geradeaus!",
@@ -556,9 +456,9 @@
       "link_url": "",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Laut Beitrag hat die New York Times beschrieben, wie zwei ukrainische Kommandeure Taktiken für Drohnen- und Panzereinsatz an der Front entwickelt haben, unterstützt durch deutsche finanzielle Hilfe. Der Autor verweist auf den Artikel als Lesestoff.",
+      "sentiment": "neutral",
       "also": [],
       "id": "195d0650c2"
     },
@@ -576,9 +476,9 @@
       "link_url": "",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Verteidigungsminister Pistorius hat Putin nach einem russischen Drohnenangriff auf Kiew auf Russisch erklärt, das sei nicht akzeptabel. Zudem liefert Deutschland laut Update weitere Iris-T-Abfangraketen.",
+      "sentiment": "neutral",
       "also": [],
       "id": "6739e3794b"
     },
@@ -596,9 +496,9 @@
       "link_url": "",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Der Podcast Sicherheitshalber Folge 114 diskutiert die hypothetischen sicherheitspolitischen Folgen einer AfD-geführten Bundesregierung für Russland-Beziehungen, NATO und weitere Bereiche. Der Beitrag kündigt die Diskussion an, ohne eine eigene Wertung zu erkennen zu geben.",
+      "sentiment": "neutral",
       "also": [],
       "id": "aa9ee8026b"
     },
@@ -616,17 +516,97 @@
       "link_url": "",
       "image": null,
       "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
+      "relevant": true,
+      "summary": "Die Bundeswehr-Video-Meldung zeigt die Verlegung der Panzergrenadierbrigade 37 mit rund 1.800 Soldaten und über 750 Fahrzeugen an die NATO-Ostflanke zur Großübung „Grand Eagle“. Gezeigt wird, wie Schützenpanzer in Litauen-Einsatzbereitschaft auf Eisenbahnwaggons verladen werden.",
+      "sentiment": "neutral",
       "also": [],
       "id": "1bc03f65f3"
     }
   ],
   "analysis": {
-    "summary": "",
-    "themes": [],
-    "sentences": [],
-    "themes_detail": []
+    "summary": "Im Mittelpunkt steht der Wiederaufbau der Heeresflugabwehr, die das Heer laut Beiträgen in Lüneburg neu aufstellt; bis zur vollen Einsatzbereitschaft dürften laut einem Beitrag noch Jahre vergehen. Mehrere Beiträge berichten über ein geplantes 6,7-Milliarden-Euro-Programm für militärische Fähigkeiten im Orbit, über das der Bundestag laut Medienberichten noch im Dezember abstimmen soll. Im Zusammenhang mit der Ukraine werden laut Beiträgen die Erprobung des Gefechtsführungssystems DELTA, eine mögliche Beteiligung von CIR-Angehörigen an BND-Operationen sowie die Frage einer direkten Unterstützung ukrainischer Einheiten erörtert; Deutschland unterstützt laut einem Beitrag ukrainische Einheiten bislang nicht direkt bei Kampfeinsätzen. Die Beschaffungs- und Vertragsmeldungen der Woche betreffen unter anderem 248 weitere CAVS-Radpanzer von Patria, die fünfte P-8A Poseidon in Nordholz sowie einen Troposcatter-Vertrag für TaWAN.",
+    "themes": [
+      "Wiederaufbau der Heeresflugabwehr (IRIS-T SLS)",
+      "6,7-Mrd.-Euro-Programm für militärische Fähigkeiten im All",
+      "Deutsche Unterstützung der Ukraine (DELTA, BND, CIR)",
+      "Beschaffung: Patria CAVS, P-8A, TaWAN, Quantum Systems",
+      "Verlegung und Übungen an der NATO-Ostflanke"
+    ],
+    "sentences": [
+      {
+        "text": "Im Mittelpunkt steht der Wiederaufbau der Heeresflugabwehr, die das Heer laut Beiträgen in Lüneburg neu aufstellt; bis zur vollen Einsatzbereitschaft dürften laut einem Beitrag noch Jahre vergehen.",
+        "item_ids": [
+          "82e4aa1d06",
+          "bdf21e8477"
+        ]
+      },
+      {
+        "text": "Mehrere Beiträge berichten über ein geplantes 6,7-Milliarden-Euro-Programm für militärische Fähigkeiten im Orbit, über das der Bundestag laut Medienberichten noch im Dezember abstimmen soll.",
+        "item_ids": [
+          "c713e0d1fb",
+          "97a944a0cc"
+        ]
+      },
+      {
+        "text": "Im Zusammenhang mit der Ukraine werden laut Beiträgen die Erprobung des Gefechtsführungssystems DELTA, eine mögliche Beteiligung von CIR-Angehörigen an BND-Operationen sowie die Frage einer direkten Unterstützung ukrainischer Einheiten erörtert; Deutschland unterstützt laut einem Beitrag ukrainische Einheiten bislang nicht direkt bei Kampfeinsätzen.",
+        "item_ids": [
+          "0265752ac9",
+          "ff817509ef",
+          "d263f46f63"
+        ]
+      },
+      {
+        "text": "Die Beschaffungs- und Vertragsmeldungen der Woche betreffen unter anderem 248 weitere CAVS-Radpanzer von Patria, die fünfte P-8A Poseidon in Nordholz sowie einen Troposcatter-Vertrag für TaWAN.",
+        "item_ids": [
+          "8ac0b610e6",
+          "005e54ab0c",
+          "7c2bcf371c"
+        ]
+      }
+    ],
+    "themes_detail": [
+      {
+        "title": "Wiederaufbau der Heeresflugabwehr (IRIS-T SLS)",
+        "item_ids": [
+          "82e4aa1d06",
+          "bdf21e8477",
+          "3f19598dd5"
+        ]
+      },
+      {
+        "title": "6,7-Mrd.-Euro-Programm für militärische Fähigkeiten im All",
+        "item_ids": [
+          "c713e0d1fb",
+          "97a944a0cc"
+        ]
+      },
+      {
+        "title": "Deutsche Unterstützung der Ukraine (DELTA, BND, CIR)",
+        "item_ids": [
+          "0265752ac9",
+          "ff817509ef",
+          "d263f46f63",
+          "6739e3794b",
+          "fe12c2a9f6",
+          "195d0650c2"
+        ]
+      },
+      {
+        "title": "Beschaffung: Patria CAVS, P-8A, TaWAN, Quantum Systems",
+        "item_ids": [
+          "8ac0b610e6",
+          "005e54ab0c",
+          "7c2bcf371c",
+          "3d4d74fa2e"
+        ]
+      },
+      {
+        "title": "Verlegung und Übungen an der NATO-Ostflanke",
+        "item_ids": [
+          "1bc03f65f3",
+          "e98b5d5c4f"
+        ]
+      }
+    ]
   }
 }

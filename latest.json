@@ -1,32 +1,26 @@
 {
-  "generated": "2026-12-12T04:32:57.650464+00:00",
-  "timestamp": "12.12.2026, 05:32:57",
+  "generated": "2026-12-13T04:32:03.239060+00:00",
+  "timestamp": "13.12.2026, 05:32:03",
   "items": [
     {
       "platform": "Bluesky",
-      "author": "@hartpunkt.bsky.social",
+      "author": "@endstationrechts.bsky.social",
       "title": "",
-      "text": "Den hartpunkt vorliegenden Informationen zufolge plant die Bundeswehr, Suchzündermunition Artillerie (SMArt 155) sowie Übungsraketen und weitreichende Raketenartilleriemunition des Typs EXTRA-S im Gesamtwert von über acht Milliarden Euro zu beschaffen.\n\nhttps://www.hartpunkt.de/ueber-acht-milliarden-euro-bundeswehr-plant-grossbestellung-von-smart-und-raketenartilleriemunition/\n\n[Link: Über acht Milliarden Euro – Bundeswehr plant Großbestellung von SMArt und Raketenartilleriemunition – Den hartpunkt vorliegenden Informationen zufolge plant die Bundeswehr, Suchzündermunition Artillerie (SMArt 155) sowie Übungsraketen und weitreichende Raketenartilleriemunition des Typs EXTRA-S im Ges...]",
-      "url": "https://bsky.app/profile/hartpunkt.bsky.social/post/3n4fhkflbsk2e",
-      "ts": "2026-12-11T13:07:44.522000+00:00",
-      "engagement": 18,
-      "followers": 1003,
+      "text": "Erneuter Rechtsextremismusverdacht in der Bundeswehr: In Braunschweig sollen uniformierte Marinesoldaten zu „L’amour toujours“ volksverhetzende Parolen gegrölt haben. Gegen zwei Soldaten wird ermittelt. Verteidigungsminister Pistorius kündigt Konsequenzen an.\n\n[Link: Rassistische Parolen bei Karaoke-Event gesungen? Polizei ermittelt gegen Marinesoldaten – Zwei Marinesoldaten sollen in Braunschweig zu \"L'amour toujours\" gesungen haben. Zudem waren sie laut Polizei aggressiv.]",
+      "url": "https://bsky.app/profile/endstationrechts.bsky.social/post/3n4ic7mkpxs2x",
+      "ts": "2026-12-12T16:10:13.250000+00:00",
+      "engagement": 54,
+      "followers": 14803,
       "is_bot": false,
       "always_keep": false,
-      "link_url": "https://www.hartpunkt.de/ueber-acht-milliarden-euro-bundeswehr-plant-grossbestellung-von-smart-und-raketenartilleriemunition/",
+      "link_url": "https://www.tagesschau.de/inland/regional/niedersachsen/volksverhetzende-parolen-bei-karaoke-ermittlungen-gegen-soldaten,bundeswehr-1324.html",
       "image": null,
       "paywall": null,
       "relevant": null,
       "summary": "",
       "sentiment": "",
-      "also": [
-        {
-          "platform": "Bluesky",
-          "author": "@dran-drauf-drueber.bsky.social",
-          "url": "https://bsky.app/profile/dran-drauf-drueber.bsky.social/post/3n4flnzyrdk2x"
-        }
-      ],
-      "id": "40d99a5d02"
+      "also": [],
+      "id": "afcc20f696"
     },
     {
       "platform": "Mastodon",
@@ -129,6 +123,46 @@
       "id": "533b951fbe"
     },
     {
+      "platform": "Bluesky",
+      "author": "@idiokratie.bsky.social",
+      "title": "",
+      "text": "https://youtu.be/HED5XWOLgYU?si=vvN4eZKG6E5HaTq0\n\n[Link: Deutsch-britischer Brückenschlag mit Amphibienfahrzeugen an der Weser - Bundeswehr – YouTube video by Bundeswehr]",
+      "url": "https://bsky.app/profile/idiokratie.bsky.social/post/3n4iujuehz2fn",
+      "ts": "2026-12-12T21:38:04.332000+00:00",
+      "engagement": 2,
+      "followers": 3114,
+      "is_bot": false,
+      "always_keep": false,
+      "link_url": "https://youtu.be/HED5XWOLgYU?si=vvN4eZKG6E5HaTq0",
+      "image": null,
+      "paywall": null,
+      "relevant": null,
+      "summary": "",
+      "sentiment": "",
+      "also": [],
+      "id": "7fe2845986"
+    },
+    {
+      "platform": "Mastodon",
+      "author": "@heiseonline@social.heise.de",
+      "title": "",
+      "text": "Reaktionsschnell ins All: Bund vergibt Aufträge für vier Schutz-Satelliten\n\nBundesregierung und DLR wollen zeigen, dass Satelliten kurzfristig gebaut, gestartet und im Orbit betrieben werden können.\n\nhttps://www.heise.de/news/Reaktionsschnell-ins-All-Bund-vergibt-Auftraege-fuer-vier-Schutz-Satelliten-11558601.html\n\n#Bundeswehr #China #Raumfahrt #Russland #Wissenschaft #news\n\n[Link: Reaktionsschnell ins All: Bund vergibt Aufträge für vier Schutz-Satelliten – Bundesregierung und DLR wollen zeigen, dass Satelliten kurzfristig gebaut, gestartet und im Orbit betrieben werden können.]",
+      "url": "https://social.heise.de/@heiseonline/117774664584654490",
+      "ts": "2026-12-12T18:06:03+00:00",
+      "engagement": 1,
+      "followers": 87858,
+      "is_bot": false,
+      "always_keep": false,
+      "link_url": "https://www.heise.de/news/Reaktionsschnell-ins-All-Bund-vergibt-Auftraege-fuer-vier-Schutz-Satelliten-11558601.html",
+      "image": null,
+      "paywall": null,
+      "relevant": null,
+      "summary": "",
+      "sentiment": "",
+      "also": [],
+      "id": "3bf8f6571a"
+    },
+    {
       "platform": "YouTube (Bundeswehr)",
       "author": "Bundeswehr",
       "title": "Grand Eagle 2026: Was hinter dem Gefechtsschießen steckt | Bundeswehr",
@@ -147,26 +181,6 @@
       "sentiment": "",
       "also": [],
       "id": "18118b14e7"
-    },
-    {
-      "platform": "Spiegel Politik",
-      "author": "Spiegel Politik",
-      "title": "Bundeswehr: Fast 80 Prozent haben null Bock auf den neuen Wehrdienst",
-      "text": "Geht es nach Boris Pistorius, ist der weitgehend freiwillige Wehrdienst ein Erfolg. Neue Zahlen aus dem Verteidigungsministerium zeigen indes: Wirklich Interesse haben nur wenige junge Leute.",
-      "url": "https://www.spiegel.de/politik/deutschland/fast-80-prozent-haben-null-bock-auf-die-bundeswehr-a-1bb15cba-6d64-4b8d-9af5-b87b89d6a822",
-      "ts": "2026-12-11T11:45:00+00:00",
-      "engagement": 0,
-      "followers": null,
-      "is_bot": false,
-      "always_keep": true,
-      "link_url": "",
-      "image": null,
-      "paywall": null,
-      "relevant": null,
-      "summary": "",
-      "sentiment": "",
-      "also": [],
-      "id": "4eb98e36c6"
     },
     {
       "platform": "ESUT Europ. Sicherheit",
@@ -467,26 +481,6 @@
       "sentiment": "neutral",
       "also": [],
       "id": "fe12c2a9f6"
-    },
-    {
-      "platform": "Augen geradeaus!",
-      "author": "T.Wiegold",
-      "title": "Merkposten: Russische PsyOps legen Europäern Lust auf russisches Gebiet nahe",
-      "text": "Ich schreibe das hier mal rein, damit die – erwartbare – Behauptung im nächsten Jahr, Europa habe doch längst einen Krieg gegen Russland vorbereitet, nicht so einfach von (deutschen) Extremisten verbreitet werden kann: Unter Berufung auf ein angebliches Gespräch des französischen Präsidenten mit dem britischen Premierminister werfen Moskauer Quellen genau das den europäischen Ländern vor. Exemplarisch zeigt sich das Vorgehen in den Worten von Kreml-Sprecher Dmitri Peskow, der von der russischen Agentur TASS wiedergegeben wird: Talks with European representatives on",
-      "url": "https://augengeradeaus.net/2026/12/merkposten-russische-psyops-legen-europaeern-lust-auf-russisches-gebiet-nahe/",
-      "ts": "2026-12-05T17:04:41+00:00",
-      "engagement": 0,
-      "followers": null,
-      "is_bot": false,
-      "always_keep": true,
-      "link_url": "",
-      "image": null,
-      "paywall": null,
-      "relevant": true,
-      "summary": "Laut Beitrag behaupten Moskauer Quellen unter Berufung auf ein angebliches Gespräch zwischen dem französischen Präsidenten und dem britischen Premierminister, Europa bereite einen Krieg gegen Russland vor; Kreml-Sprecher Peskow wird dazu zitiert. Der Autor warnt vor einer solchen Behauptung als russischer Desinformation.",
-      "sentiment": "kritisch",
-      "also": [],
-      "id": "ab6ea734c0"
     }
   ],
   "analysis": {
